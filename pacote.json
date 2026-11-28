@@ -1,0 +1,374 @@
+{
+  "nome": "claude-skills-pack",
+  "versao": "1.0.0",
+  "auditado_em": "2026-11-28",
+  "skillspector": {
+    "versao": "2.12.0",
+    "fonte": "git+https://github.com/NVIDIA/skillspector.git@1cd5a1d05ace88c661659d26a0f83a91af4522f4"
+  },
+  "repos": {
+    "mattpocock": {
+      "url": "https://github.com/mattpocock/skills.git",
+      "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "licenca": "MIT"
+    },
+    "nvidia": {
+      "url": "https://github.com/NVIDIA/SkillSpector.git",
+      "commit": "1cd5a1d05ace88c661659d26a0f83a91af4522f4",
+      "licenca": "Apache-2.0"
+    },
+    "ecc": {
+      "url": "https://github.com/affaan-m/ECC.git",
+      "commit": "b38be6a7f6350964d59328b52f0624e1d1d552d1",
+      "licenca": "MIT"
+    },
+    "videokit": {
+      "url": "https://github.com/digitalsamba/claude-code-video-toolkit.git",
+      "commit": "b0f64a953b6888de4ca3a655be0f9c81cd1eab6b",
+      "licenca": "MIT"
+    },
+    "remotion": {
+      "url": "https://github.com/remotion-dev/skills.git",
+      "commit": "c7cb2fdcacd134fb2ccb9b7a44f9ffa44e467271",
+      "licenca": "não declarada"
+    },
+    "uiux": {
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "commit": "ccce51cba388476d4f403091ddb91636d5cd9fed",
+      "licenca": "MIT"
+    },
+    "vercel": {
+      "url": "https://github.com/vercel-labs/agent-skills.git",
+      "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+      "licenca": "não declarada"
+    },
+    "karpathy": {
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills.git",
+      "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+      "licenca": "não declarada"
+    },
+    "ponytail": {
+      "url": "https://github.com/DietrichGebert/ponytail.git",
+      "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+      "licenca": "MIT"
+    }
+  },
+  "grupos": {
+    "essencial": "Segurança, contexto, entrevista de planos, menos código",
+    "arquitetura": "Planejar, aprender e arrumar a arquitetura",
+    "video": "Edição de vídeo, FFmpeg e Remotion",
+    "frontend": "UI/UX, React e acessibilidade",
+    "multi-ia": "Segunda opinião do Gemini (app, navegador ou API)",
+    "plugins": "Superpowers, skills de exemplo da Anthropic e segurança da Trail of Bits"
+  },
+  "itens": [
+    {
+      "id": "skill-inspector",
+      "grupo": "essencial",
+      "tipo": "skill",
+      "repo": "nvidia",
+      "caminho": "skills/skill-inspector",
+      "para": "Audita skills antes de instalar (usa o SkillSpector)"
+    },
+    {
+      "id": "parceiro-pm",
+      "grupo": "essencial",
+      "tipo": "skill",
+      "local": "skills/parceiro-pm",
+      "para": "PM, Scrum Master e dev: planejamento, retro, backlog e ideias"
+    },
+    {
+      "id": "fio-do-contexto",
+      "grupo": "essencial",
+      "tipo": "skill",
+      "local": "skills/fio-do-contexto",
+      "para": "Retoma de onde parou e protege o que já funciona"
+    },
+    {
+      "id": "grilling",
+      "grupo": "essencial",
+      "tipo": "skill",
+      "repo": "mattpocock",
+      "caminho": "skills/productivity/grilling",
+      "para": "Motor da entrevista (necessário para grill-me)"
+    },
+    {
+      "id": "grill-me",
+      "grupo": "essencial",
+      "tipo": "skill",
+      "repo": "mattpocock",
+      "caminho": "skills/productivity/grill-me",
+      "para": "Interroga você sobre um plano até fechar todas as decisões",
+      "requer": [
+        "grilling"
+      ]
+    },
+    {
+      "id": "handoff",
+      "grupo": "essencial",
+      "tipo": "skill",
+      "repo": "mattpocock",
+      "caminho": "skills/productivity/handoff",
+      "para": "/handoff: passa a conversa para uma sessão nova"
+    },
+    {
+      "id": "ponytail",
+      "grupo": "essencial",
+      "tipo": "skill",
+      "repo": "ponytail",
+      "caminho": "skills/ponytail",
+      "para": "A menor mudança que resolve (menos código, menos tokens)"
+    },
+    {
+      "id": "karpathy-guidelines",
+      "grupo": "essencial",
+      "tipo": "skill",
+      "repo": "karpathy",
+      "caminho": "skills/karpathy-guidelines",
+      "para": "Evita os vícios de IA programando"
+    },
+    {
+      "id": "grill-with-docs",
+      "grupo": "arquitetura",
+      "tipo": "skill",
+      "repo": "mattpocock",
+      "caminho": "skills/engineering/grill-with-docs",
+      "para": "Entrevista usando a documentação do projeto",
+      "requer": [
+        "grilling"
+      ]
+    },
+    {
+      "id": "teach",
+      "grupo": "arquitetura",
+      "tipo": "skill",
+      "repo": "mattpocock",
+      "caminho": "skills/productivity/teach",
+      "para": "/teach: escola dentro da pasta, com aulas em HTML"
+    },
+    {
+      "id": "codebase-design",
+      "grupo": "arquitetura",
+      "tipo": "skill",
+      "repo": "mattpocock",
+      "caminho": "skills/engineering/codebase-design",
+      "para": "Vocabulário de módulos e interfaces"
+    },
+    {
+      "id": "domain-modeling",
+      "grupo": "arquitetura",
+      "tipo": "skill",
+      "repo": "mattpocock",
+      "caminho": "skills/engineering/domain-modeling",
+      "para": "Mantém GLOSSARY.md e ADRs"
+    },
+    {
+      "id": "improve-codebase-architecture",
+      "grupo": "arquitetura",
+      "tipo": "skill",
+      "repo": "mattpocock",
+      "caminho": "skills/engineering/improve-codebase-architecture",
+      "para": "/improve-codebase-architecture: relatório visual de melhorias",
+      "requer": [
+        "codebase-design",
+        "domain-modeling",
+        "grilling"
+      ]
+    },
+    {
+      "id": "video-editing",
+      "grupo": "video",
+      "tipo": "skill",
+      "repo": "ecc",
+      "caminho": "skills/video-editing",
+      "para": "Pipeline de edição de vídeo real"
+    },
+    {
+      "id": "ffmpeg",
+      "grupo": "video",
+      "tipo": "skill",
+      "repo": "videokit",
+      "caminho": ".claude/skills/ffmpeg",
+      "para": "Converter, cortar, comprimir, extrair áudio"
+    },
+    {
+      "id": "moviepy",
+      "grupo": "video",
+      "tipo": "skill",
+      "repo": "videokit",
+      "caminho": ".claude/skills/moviepy",
+      "para": "Montagem de vídeo e texto em Python"
+    },
+    {
+      "id": "remotion-best-practices",
+      "grupo": "video",
+      "tipo": "skill",
+      "repo": "remotion",
+      "caminho": "skills/remotion-best-practices",
+      "para": "Entrada das skills Remotion (vídeo com React; precisa de Node.js)"
+    },
+    {
+      "id": "remotion-create",
+      "grupo": "video",
+      "tipo": "skill",
+      "repo": "remotion",
+      "caminho": "skills/remotion-create",
+      "para": "Cria projeto de vídeo Remotion"
+    },
+    {
+      "id": "remotion-render",
+      "grupo": "video",
+      "tipo": "skill",
+      "repo": "remotion",
+      "caminho": "skills/remotion-render",
+      "para": "Exporta MP4"
+    },
+    {
+      "id": "remotion-captions",
+      "grupo": "video",
+      "tipo": "skill",
+      "repo": "remotion",
+      "caminho": "skills/remotion-captions",
+      "para": "Legendas animadas"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "grupo": "frontend",
+      "tipo": "skill",
+      "repo": "uiux",
+      "caminho": ".claude/skills/ui-ux-pro-max",
+      "para": "Base local de estilos, paletas, fontes e UX",
+      "remover": [
+        "scripts/tests"
+      ]
+    },
+    {
+      "id": "react-best-practices",
+      "grupo": "frontend",
+      "tipo": "skill",
+      "repo": "vercel",
+      "caminho": "skills/react-best-practices",
+      "para": "Performance em React e Next.js"
+    },
+    {
+      "id": "web-design-guidelines",
+      "grupo": "frontend",
+      "tipo": "skill",
+      "repo": "vercel",
+      "caminho": "skills/web-design-guidelines",
+      "para": "Auditoria de UX e acessibilidade"
+    },
+    {
+      "id": "orquestrador-multi-ia",
+      "grupo": "multi-ia",
+      "tipo": "skill",
+      "local": "skills/orquestrador-multi-ia",
+      "para": "Decide quando pedir segunda opinião a outra IA"
+    },
+    {
+      "id": "consultor-gemini",
+      "grupo": "multi-ia",
+      "tipo": "arquivo",
+      "local": "extras/agents/consultor-gemini.md",
+      "destino": "agents/consultor-gemini.md",
+      "para": "Subagente que consulta o app Gemini do Windows"
+    },
+    {
+      "id": "gemini-comando",
+      "grupo": "multi-ia",
+      "tipo": "arquivo",
+      "local": "extras/commands/gemini.md",
+      "destino": "commands/gemini.md",
+      "para": "/gemini: pergunta ao Gemini pelo navegador do app"
+    },
+    {
+      "id": "consultar-ias",
+      "grupo": "multi-ia",
+      "tipo": "arquivo",
+      "local": "extras/scripts/consultar_ias.py",
+      "destino": "scripts/consultar_ias.py",
+      "para": "Script: Gemini/OpenAI por API (chaves em ~/.claude/.env)"
+    },
+    {
+      "id": "superpowers",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "obra/superpowers-marketplace",
+      "plugin": "superpowers@superpowers-marketplace",
+      "versao": "7.0.2",
+      "para": "Brainstorming, planos, TDD, debug sistemático, verificação"
+    },
+    {
+      "id": "example-skills",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "anthropics/skills",
+      "plugin": "example-skills@anthropic-agent-skills",
+      "versao": "ca45fc496a34",
+      "para": "frontend-design, mcp-builder, skill-creator, webapp-testing e mais"
+    },
+    {
+      "id": "insecure-defaults",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "trailofbits/skills",
+      "plugin": "insecure-defaults@trailofbits",
+      "versao": "2.0.3",
+      "para": "/insecure-defaults:audit — senhas padrão, cripto fraca"
+    },
+    {
+      "id": "supply-chain-risk-auditor",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "trailofbits/skills",
+      "plugin": "supply-chain-risk-auditor@trailofbits",
+      "versao": "2.0.4",
+      "para": "Risco das dependências"
+    },
+    {
+      "id": "differential-review",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "trailofbits/skills",
+      "plugin": "differential-review@trailofbits",
+      "versao": "1.1.4",
+      "para": "Revisão de segurança de diff/PR"
+    },
+    {
+      "id": "sharp-edges",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "trailofbits/skills",
+      "plugin": "sharp-edges@trailofbits",
+      "versao": "1.1.3",
+      "para": "APIs fáceis de usar errado"
+    },
+    {
+      "id": "c-review",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "trailofbits/skills",
+      "plugin": "c-review@trailofbits",
+      "versao": "2.0.4",
+      "para": "Auditoria de C/C++"
+    },
+    {
+      "id": "rust-review",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "trailofbits/skills",
+      "plugin": "rust-review@trailofbits",
+      "versao": "1.1.2",
+      "para": "Auditoria de Rust"
+    },
+    {
+      "id": "property-based-testing",
+      "grupo": "plugins",
+      "tipo": "plugin",
+      "marketplace": "trailofbits/skills",
+      "plugin": "property-based-testing@trailofbits",
+      "versao": "1.2.2",
+      "para": "Testes baseados em propriedades"
+    }
+  ]
+}

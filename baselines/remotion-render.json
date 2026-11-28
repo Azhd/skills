@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:11e4f9f42317df7b6c4bb485621b2ef13cc7d52c292fa4e5f3d137b7b9481f4b",
+   "rule_id": "RP1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a2329644f936222df2046306a6bc5ac2d1965c68e4c8b2a16041490ab360ea41",
+   "rule_id": "RP1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a9a8d7e3476ea8003ccae751f68ddeedbc60b95f1ecbe7808d4dd3b13689bb72",
+   "rule_id": "RP1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fa7bdfaea021d149d8504724ff3661d1e9a0b59b28112a0a045900712b9bc0ac",
+   "rule_id": "RP1",
+   "file": "transparent-videos.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f4a5b44e3ab76c918bb6ae31f5a68ded482eb9f87e4a0f1f204bd120f75e458c",
+   "rule_id": "RP1",
+   "file": "transparent-videos.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

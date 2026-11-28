@@ -1,0 +1,25 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:94c9ca9ad3a17fadaf9a7c135740f681eb3b730720d6e56df3e857cea203d293",
+   "rule_id": "RP1",
+   "file": "display-captions.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:63f9c96693fe7a2d2f860b01cee790e4cef42ada6efc68889dfce5c18d68cb74",
+   "rule_id": "RP1",
+   "file": "import-srt-captions.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:714ea29f5d1391c68956da3e3df857d30981c72032c49efd7d2b71ac782b9b46",
+   "rule_id": "RP1",
+   "file": "transcribe-captions.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:8c99ab1eccce9363d0e4f70b51d6a2a705fbd2410ec0b96c9dbe05536e653542",
+   "rule_id": "AST4",
+   "file": "skills/supply-chain-risk-auditor/scripts/sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ce5899424077ce7a50bcd48d5d80354b5ee869a4b46958452e9ed61ba6f48bcf",
+   "rule_id": "AST4",
+   "file": "skills/supply-chain-risk-auditor/scripts/sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6279c68a777808eedb9da5d0a3022b490459f00baa7b9c982e0808532f8f4ae2",
+   "rule_id": "AST4",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:93a033d726ec62c04c11f83bc25e10144e5858c9a7e5a95a169ae090d4b2027c",
+   "rule_id": "AR2",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5b5edf336a15ba47f2ead2bb1383248535310f88e79345c0ce75268ef8ef46f0",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2d1cc9c40a8a85a40476a35eba8086443c3e6a72735fa7bf3fc0ee4c51ab0cd3",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:99a3bb1bd4cfa472b32967929dc6747834e09acd819c5206ea3e97d080acb4bf",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4a5dbc73138e5f6c2883cf5c33b025a98c9ee7839184f2ae8a2504e2e88ad36f",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f4a01cc50a4e0cd4547e45fd68a6b37aa3cb3fc886c4707d97a67d494a84a1a5",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0d9031dd45f56c01707bf54acb20ac9e9a7b473f425054e93a0a0af392827e17",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:bdf9ffbda642ab5fb4daf37d863011a26d05c423244770fff3f29717d677b969",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:985332bcb08ede67a97f1577acc0acb20eee940ee4e6df5d9940c7453f6fae69",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:81afb76f3e58979ceeddcdad06e9f2b113bbc6c886d38fc9f9a37e0fd2c29259",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8ffccb21480446fd55d518b73db3b0069dde97e8304062eadc876ffcc47d940a",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1708de59f3cc077101eac17e30eae23791209087f5aeed04eb88dab6146b4ed7",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:15d8fa35a25a0619612b35789b88ea810eff38d6a43ccb7d86a4001eb441bcd6",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d2db70bc0331e2ddcb0ad28f7328c67732a05a4c4fc4abea4ba964741f966085",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1e56f08d4f8e53091292d4700648bf89a3b936139de91b8cfba0f82538b9c798",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:88093ab9f4b01fe070586462d0e3a115d1066104e53d56633026c5b7779b49cc",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:879dabb0680bb52b0a16e7dab110b397ca626393717227a4d1f447a8688ab057",
+   "rule_id": "E2",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fea58c953825a9ce4133b4391b7b5a8373368760557b6e30a61b034cd86bdbd9",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b1c98f59ce4ea49e633d41baa71693298967502cc9696732abc47636d9c8a502",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:59f14cb1fafeb949647dd1658648a0fa9acca593ae00dc2a98b414595e2d3d5a",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3fd45f8f88ac553e1a6fc9ce2220d4d3a5075d63a2f8f818d83a862cbdcb4b51",
+   "rule_id": "E1",
+   "file": "skills/supply-chain-risk-auditor/scripts/test_sources.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1ae6c8ae323e995ec462590213507a06dfdea8e13751552732c3f7f59c394a44",
+   "rule_id": "PE3",
+   "file": "skills/supply-chain-risk-auditor/scripts/collect.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:eda758a729eb37302b304a63fce4e6d9b8c95b8412e5578057e3907c52e4e0f2",
+   "rule_id": "SC4",
+   "file": "evals/fixtures/data-service/pyproject.toml",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:274d20107eb185ab346df077c4479fac9d7450d08cff8753fe04ce1d5406355a",
+   "rule_id": "SC4",
+   "file": "evals/fixtures/data-service/pyproject.toml",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:09931f4e66754b6ca413fb841dab9d400dfd0055004ca305e6df6da6a51f1f1e",
+   "rule_id": "SC4",
+   "file": "evals/fixtures/shipping-api/package.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:685faad0bf878efc488a8bdfbc5242193d34b549893d946370792749e4082a30",
+   "rule_id": "SC4",
+   "file": "evals/fixtures/shipping-api/package.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

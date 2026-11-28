@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:f8fb25ebf005eee862e5cc6bd3e80b2fc05cf1ae2c70b435eec87c8b95de6ca1",
+   "rule_id": "AS3",
+   "file": "README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ccbe71ae56942a69db1b3cdc2ba5eb31db94312746cf65afdd6b3d12033712f2",
+   "rule_id": "EA2",
+   "file": "skills/differential-review/patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

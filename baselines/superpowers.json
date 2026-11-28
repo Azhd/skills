@@ -1,0 +1,1177 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:696f53bb8302fbb77712dce90ab5780ab03be76772805000a8e7a9e1048e01be",
+   "rule_id": "BH1",
+   "file": "hooks/hooks.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:52a66a619b30aaad2af8833cd5a13f9f7d6e8bf3828c652c49824c73cd1ed018",
+   "rule_id": "RP1",
+   "file": ".github/PULL_REQUEST_TEMPLATE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:eb0007e480453953e100218a05889659b81e875c7e6201d0443fa5c894629051",
+   "rule_id": "RP1",
+   "file": "AGENTS.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:79df2b14591c102b532844b8df0649a7be7c05947f48e6ce2eed96f35192b980",
+   "rule_id": "RP1",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c1d136216e938972923c9b5cf7cd6fb83dfe57b789b15008eda62b0215051b08",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7d38df7651bdfa271081e6a8823c49e2cab0e842a34788a1350a222eda5c72d9",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3e1dee17d9b146618bf78f66072cc2b23f62c3c15a8a7fcf1db9eaa5a0bb69c7",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:798b6e21b9a765e71158dba3d6dae4c4a5cbefb38a72ffb9161a333e76896e3a",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6e4b75c69d5f8abfac5dec435f66972c8742756a61ebe17bc6c6997d8691cc97",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:79944664ea0d2fa9c19ac51891516897bf185911a711e6e4b5c8e344f7d7a2e9",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:97beef18c8588c67aeb6777bfae6e7fa23ee547550d870413ac396b7d21e1244",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:87cae609968ccceeca0456f22fc5d0401b442d60a959c58100fd394d3c15f1f1",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f44f44ef2f0f4157af6433098e8ca18ac4eb609606b2ff39c3b09e453710aac0",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e59793898bf04a45aff0e52789c5a5094848a7490d07cbff8c396a5e00991786",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:32c0a8cc5e1ce27812c61c4d80b5f5c5e4e1d437e0cfb35b3be324bc301637b4",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8c735d07c167af771aa6bbd9c3128d48a3bc1494e0c4c64db2391a62f6d45a98",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a666d2948e550e9241a47dbe572a36282961e0bdb0c2d1fc4583c26d8693c11f",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7db64267218c4eb5aa1a6c7f6f58b05743477443e11e1417d2ace6ede10a1146",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4467cb7aaa4c3402bc8261582ea76ce3a2354e8b019667874cad9ef2105c2fb4",
+   "rule_id": "AS3",
+   "file": ".muse-plugin/plugin.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:168427b9ed370e1b62430502d01ec91029d77c58604f6ed2394cfea261dd81cb",
+   "rule_id": "AS3",
+   "file": "GEMINI.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b810441fabada94f0cc020fbae8909e2dff5acbcd261ec133aac98703269ba27",
+   "rule_id": "AS3",
+   "file": "README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7eed2a5537b91de2dfca862b4f28452474089cb5d86386a16c1f32024f8f53b9",
+   "rule_id": "AS3",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8a70ceb2de70cfc8fb43f47bbdc44ff5c0b3cb3ba6428649a9eb9ccf12b923e2",
+   "rule_id": "AS3",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8f86be5b6b6e1336ef2f8a4dd522b0d0b4ae03c5df43f59246e6f00246097ded",
+   "rule_id": "AS3",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:26c81756d3689782197e9cdbf674da625845d999f4f4112b90140c5d2a122e4d",
+   "rule_id": "AS3",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:898928494885783f6ab4b444366ac6516e7687bec1b01f3ab7bb54c8e11e975d",
+   "rule_id": "AS3",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e049c8817eca9cd85992a7419097c319c2585bf97ee7d28f67ec65d409fb1fc9",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-22-opencode-support-implementation.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5a9f6f9e35c786a0e03957cb77392a398e29a7d34fd73e825defd4d14a11a340",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:192626890350df71f0101786c135c37e363ea371e1754039e034748136f1487e",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7f1efb64dfe09c99e575c45e53b765d38e15e6c10276e6fb9835897298830900",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:dfb1c634d071928ba379294f21c8634275059dff7d5c7a49d792af232a1a15c2",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9449168460ed17156692ffa9499e2464b7de7038053a5a266b37d638cbd78b3a",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:951d939b35f93e01658ff4a356cc77e36aa3a33058b81b30832b1f845a8a73b0",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:becbf033142aaa358a807a0497075136b7c2cdf5c8d272c019615f07659fc4d9",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:597c53d86e1d7ef8b802cfc8ce0df75a75995b8d2358ddc687d905c04f87b03a",
+   "rule_id": "AS3",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e29f32c2fe2a6118341955f43297c3e3165ec04150359037c6559ff5248b6930",
+   "rule_id": "AS3",
+   "file": "docs/plans/2026-01-17-visual-brainstorming.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:bada4818ec9f059fba015f691381531b0876b3c489ccb073223a09580c8490a4",
+   "rule_id": "AS3",
+   "file": "docs/plans/2026-01-17-visual-brainstorming.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:300f9e1ec03ed7cc8860f3d225820c78151fe5e3872ccd6bf192ef31f55ffcb6",
+   "rule_id": "AS3",
+   "file": "docs/plans/2026-01-17-visual-brainstorming.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:92a0e7e5a082ef9303fb9dc862da342293db43a66be2a7f48c634efc0be90fda",
+   "rule_id": "AS1",
+   "file": "docs/porting-to-a-new-harness.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e05c5ef0083d0b4a02ffd5506b929584471abe41297deff92bd3c6a93165d749",
+   "rule_id": "AS3",
+   "file": "docs/porting-to-a-new-harness.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f79cdca77f0b0437d97b3888bc6277a0db2876f6370ee05303effd388442d0fa",
+   "rule_id": "AS3",
+   "file": "docs/porting-to-a-new-harness.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6ab2a8ff25711a1e9ba847900d1e14e4883b3b56b9dd6cb31c1254528f0e8342",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-01-22-document-review-system-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4c2a174139bb2a6f63f43a883e2bb248891e74490976b9b8a3bc4f1c3ad34fc5",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-01-22-document-review-system-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:68a9fd6f8691331737d5fa9c7094f333489d00d9de090ba750305165dec6eb22",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fae95211c4308bd4f2825c89403f57adfaa13fa3f60fd84571def78937b748e9",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:893abd44edabca14bbdbf2d55025a625b7a63b27d6dbd9493ef558372b95d5d5",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e9c1b940dfbad938e6bcd1ce959f3e8829307254f48577ab19e840fdd32a7c8c",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-03-23-codex-app-compatibility-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1c273c7282606d77ea7b76c8a79951c3f2f0e418a192779f926fa3f8de6508ac",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:17b15d846a1d1c0b244ea83eec3077c7655d85f7b511bef141d1c3cf9a98ce5b",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:da875fda3c6688563b01f8a0b52a6272d6f63fe8b9ffe197e7d113dd45d0aeec",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b5c42e36c30f87b87941d408c3bcc075d164e8b15064d044101534e1d08a1829",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-05-05-platform-neutral-config-refs-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b35166edba844972e7b4dfb569aadccee6eff97f23488fa89adec1b30f89287d",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:671b70e38d0390b68abc2c0c3b2f3b0b279ca79569e9bdedd904c62d1723385d",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6b324a178b341d7c976c456cdbab301205b4c69ff788aee6f9cba60213eefc40",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cb8f77d519e17212fe148bd72e891e8ace8258715dbef102f688612f19ecaa6a",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-05-05-platform-neutral-prose-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6c959c4605501944a2de58a3de158922f401c75a6dd8dc1c7a9a07ed77949058",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-06-09-sdd-task-scoped-review-dispatch-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4bddaca06cb7d716ff71d939a39743edc3a31ad626d27927d34c3ba4e962ca7b",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-06-10-positive-instruction-redesign-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:901fd7180c6ba149632a49412674857339043f1096bce2ae738791741899cbe8",
+   "rule_id": "AS1",
+   "file": "docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:01f0f8149db2cd6f4c672f557fba5ef579a4aa2b099d322309bc9cb906bdcaeb",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:944601c498c4ce64cea3a9295ab43a5ccdc3e52e377076d0729f6c8a91bacea4",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-07-30-codex-efficiency-fixes-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:32f3d3d4dc2b8ee5c7a96267456033ea44c737499684f3480e49fcde92cb66c8",
+   "rule_id": "AS1",
+   "file": "docs/superpowers/specs/2026-10-06-antigravity-marketplace-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:06d0526c3f62a53f73e9d4c6031d3e751a8d0b95714692cd23751dd32d37b80c",
+   "rule_id": "AS3",
+   "file": "docs/superpowers/specs/2026-10-06-antigravity-marketplace-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d3fa55e7bafad998f559278156147ac83ecc3a8de929297a617a3e89ec1ea265",
+   "rule_id": "AS3",
+   "file": "hooks/session-start",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0a8c43987d31dd0c6a0abd0399961f9ca2783d6e3118955ef492c1361bcf1cda",
+   "rule_id": "AS1",
+   "file": "skills/using-superpowers/references/codex-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:adccab68e1692b2d8e4c17e78d2180d1d5d93076e04294d030afd24b9e2e3afd",
+   "rule_id": "AS1",
+   "file": "skills/using-superpowers/references/codex-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:14724536f57eb93194021eb53e69fec3a0dc46d8de88d7322218a73a0efbb83a",
+   "rule_id": "AS1",
+   "file": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:21328e06e83b90770205ea7ca3eb32e1b7f1b32cf3ed6413ca80555083526aba",
+   "rule_id": "AS1",
+   "file": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:513f72ab4de3699c9d5efe93e542975554af11ddb40d06b62a6f302e250be2f2",
+   "rule_id": "AS1",
+   "file": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:043d1897949d9a377c627b775fcf8e51d706c356e47badc52c02fdd4f84a5ddf",
+   "rule_id": "AS3",
+   "file": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7abf8ab6bcd5d2ca98c5c6016e5c9105e774de89281044ada33fb5f876d9d90a",
+   "rule_id": "AS3",
+   "file": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:448dd1cb1d4644bc4eff33d6daa8476ded7f618e7ba30914b841e1b9c25f2daa",
+   "rule_id": "AS3",
+   "file": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:dcd746d52226ac78e6b727d1bf8ea0b3c95cc1a06b8bd4a35486f4b2afd6d735",
+   "rule_id": "AS3",
+   "file": "skills/writing-skills/references/CLAUDE_MD_TESTING.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f3ad1999b77e915a3ac14c759491fb72ffadd10e6e7caafcf3e07a7a5219fd86",
+   "rule_id": "AS3",
+   "file": "skills/writing-skills/references/discovery.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6e2e930e39f6fb254a38a17725fa7f57c92c3c2c9ab0addc11237e5a18f7563a",
+   "rule_id": "AS3",
+   "file": "tests/antigravity/test-antigravity-tools.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c6c61d532cbc408ec559b6fdc85aa93bcfa5e839ef8891a827a2db50c1c53475",
+   "rule_id": "AS3",
+   "file": "tests/claude-code/test-worktree-path-policy.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:91241d4ed5bf94f62a5cf8216a56e5fabff61fe8b9e22b18fe3427f7da3d009d",
+   "rule_id": "AS3",
+   "file": "tests/claude-code/test-worktree-path-policy.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f44413f455d09cd747198aa1beccf7a497755ca0790c3f7dd8b25160077014f7",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:13838fc9ceb67d894d7ffa7fbb94c877fc9e8ec4b1fe3e0954ea1e1af4a49d10",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:251aa3d2c39fe276156c21a55f1a6264f00ba748f3ccc842ee78e14517f1612e",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6124191279f424f18890b099e2aa515c706ec91e6a3c1172967ca1b5c492bf07",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5e37b17cd148133b5f7445ff629ed01ac2760cb963f2c50a8140c9aa864b81ec",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0283c634fef9fb11481a5e24e0ae08c44b2a8ee79da3b104a18a19a043cef38e",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2245302fc73c82c6822e2ad8fc59217ca4da5406e8e0a9f8793c5d31b40dae59",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6947f74d9c91f94ec1f077de3a8b550973421478c68e344d254888da88727681",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:70e8b04c1b68b0296c852e903e39777c4434a8db213958e2e165ee555598ccfb",
+   "rule_id": "AS3",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5c134abe9fae3350c6d727844d06e4512aa789545dd397dae2b6341640f2c9ea",
+   "rule_id": "AS3",
+   "file": "tests/codex/test-package-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3c4d3589b17eb9a84257c802416d975a86185258870cf0feb591347534460cca",
+   "rule_id": "AS3",
+   "file": "tests/opencode/setup.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:409af7233e55873a6f68fb32d3f02636ec845b8d03e2dd810673cc1538d19c84",
+   "rule_id": "AS3",
+   "file": "tests/opencode/setup.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:747347919f741d3c6f1d6abf0930c1b36db2b530c5f8148b53474049bd18727a",
+   "rule_id": "AS3",
+   "file": "tests/opencode/test-plugin-loading.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b5cdd2c3dc1fdd00092d33348d7700a59dcbb4610897d421dba187817bee2dfb",
+   "rule_id": "AS3",
+   "file": "tests/opencode/test-priority.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:34479dfb35478c7b551c9b2b164b5083c1e87b75d94d79e146589c48b1ae0bc1",
+   "rule_id": "AS3",
+   "file": "tests/opencode/test-priority.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b4e12bce57f13681e1268305294a1d0dce4d1f46d226f005edc8f77e05974393",
+   "rule_id": "AS3",
+   "file": "tests/opencode/test-priority.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9a076f3d85926ac6a652f03261deee3ae3029a13e901c9f69f0baad5ace49437",
+   "rule_id": "AS3",
+   "file": "tests/opencode/test-priority.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6c82559175b8a292f41efedd06bb164507b46b7d5ecbdb8781ece1fde1627d4b",
+   "rule_id": "AR2",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1f6ff04e3cdabda980b17cd87b3840764df90a804bf97cd41e32460d15cba66e",
+   "rule_id": "AR2",
+   "file": "skills/diagnosing-superpowers/prompts/request-conflicts.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:370f2186190369be209fa4ac087e300018045d5c13cad1af85d170483cc029cc",
+   "rule_id": "E1",
+   "file": "docs/superpowers/specs/2026-08-27-diagnosing-superpowers-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:951d163f7a2223d01e43356dc46ba53533eae89542770a55d80e77f4df4edec6",
+   "rule_id": "E1",
+   "file": "skills/diagnosing-superpowers/references/github-issues.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:82bae5c0df4ea301ea7572c73993051d5a1a487dd374d13e839a55370d8ae274",
+   "rule_id": "E4",
+   "file": "skills/systematic-debugging/defense-in-depth.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d828a23cc1b2ac225ccb4169ed834754cf6cc5fe79efc6f8af0ce19be94f5e3b",
+   "rule_id": "EA3",
+   "file": "CODE_OF_CONDUCT.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a95413a88cfcb55bfb661d6dc0e0980d475f0484eff9dd37e788d671f5da5348",
+   "rule_id": "EA2",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b854215cede86b2085c271f3e17b03eb2cd4f159630939c112e70884d934a0d0",
+   "rule_id": "EA2",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:261cf1f5791cf5751826fc4a459b64c4e956c18f44c853ee06d907f925613937",
+   "rule_id": "EA2",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ec97cd79f8a8cbd2c952f3bb0c4b34fe19d99fb8b3cf993431fb186fc14653fe",
+   "rule_id": "EA2",
+   "file": "docs/superpowers/specs/2026-06-10-positive-instruction-redesign-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f2f3439c723c4f989cf4158f1f681895f26d860e0af51487f652b0ee99f80ebe",
+   "rule_id": "EA2",
+   "file": "docs/superpowers/specs/2026-08-27-diagnosing-superpowers-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ad4c637331a610acd973ebbcad9db935a87743dcfce0293a822dd6794bf8bd6b",
+   "rule_id": "EA2",
+   "file": "skills/requesting-code-review/code-reviewer.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:afd74b11eb916d6750e5da5d45c2c35360c89628eb7b17f8e6cd3feaa2ea5ba6",
+   "rule_id": "EA4",
+   "file": "skills/systematic-debugging/condition-based-waiting.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c8b6d44f3ffa5bbe2e4da29ff6748761ad117ff47d066ccd42364f473106d164",
+   "rule_id": "EA2",
+   "file": "skills/using-git-worktrees/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:40397173f6d03eeb9a4a9e3b256f59236c3e60759741a5cf13637d44bb7d4baa",
+   "rule_id": "EA2",
+   "file": "skills/using-git-worktrees/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f04be23c4a6b2c359e9d13307ca60e2388b159150be2398e6f2a952e0076b5db",
+   "rule_id": "EA2",
+   "file": "skills/using-superpowers/references/codex-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:daf974d2f578fcf52f5d6c2ef370b16ec3707d3e9a2fc396bf03bbefc80e9fd3",
+   "rule_id": "EA2",
+   "file": "skills/verification-before-completion/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3b6e9687867902377d190e2eb82cbc79a086362587cde4a9d4b49ab18d86eddd",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-extended-multiturn-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e44d8be6579c3a2e516c11a43cd79d6a0cecb61e7efac465194cb24c0adfbfcb",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-extended-multiturn-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2962cc9a81f3f2b549a4d8492d19d58a7a223ae5ac1e223fb696a025bdcf5310",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-extended-multiturn-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5ab9c3d8d134126047bc99978fc1c18efb496fb4aa6b6ebdc2d9dee34694ad44",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-extended-multiturn-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:dfcf8d0665e54e17da57f8efe667cbd0df186412d728fc41b5d1d18087a54fcd",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-extended-multiturn-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6ae4d487abd14136de90307eba166fb6fd8fe6cc31bbd22151250d991fa4579a",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-haiku-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b5352fb3ffee39326932c52bfd14f3da6e31cedc2ae1438b7615c88b231f44f3",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-haiku-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d5dde3aad882a3766a3003fdbb19de3fa6b533a1966e5328052f18319c6dca02",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-haiku-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3dcfdef3f32dd00c1d35847e678c11d44643cb0181e7de28e1241075482586b4",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-haiku-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:dee479718ee74f38857313c580724949d14d2c3a0d43a6a8a47a3c4424353f5b",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-haiku-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:dd140b563feee9ea8c70c00ec2761142eecad72346ffe4271b9ca35f47e0843e",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-multiturn-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7f97fac4832372b9b42c114aa555ed7700c31a4e760e41809d6f35fa08412ee8",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-multiturn-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:044b83569036411103abd77c7e0d394d6179e144c63c667656421e3dea3baf0a",
+   "rule_id": "EA5",
+   "file": "tests/explicit-skill-requests/run-multiturn-test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f053ed296e4de13463e3c25422460a295b1165e2afef19b79940549d4d581697",
+   "rule_id": "MP2",
+   "file": "skills/using-superpowers/references/muse-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a8d992b5c87d94462592afad06fe561582143baf2542b799836f5be88ac7106b",
+   "rule_id": "MP3",
+   "file": "tests/brainstorm-server/server.test.js",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:683585b239766d8942652d25c7724eadd9fd9a75c80774e55011b62c1a5ba89a",
+   "rule_id": "PE5",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c9b1acaeb8123606cc3fcef339d42539ecf5db92a36d8c373ac624363f2df71e",
+   "rule_id": "PE5",
+   "file": "docs/plans/2025-11-28-skills-improvements-from-user-feedback.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:71868b2f967b8c38e072260329c6380dee574ae08b383ecfca854b233b84958a",
+   "rule_id": "PE3",
+   "file": "docs/superpowers/specs/2026-05-06-lift-drill-into-evals-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:298923bf1065afbf915310d2dd8048a84b18f5e5ff5ab594fecbe3cf1c38b038",
+   "rule_id": "PE3",
+   "file": "docs/superpowers/specs/2026-05-06-lift-drill-into-evals-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:892bb8ac607c5ce6a4fab9eb97bf48e39246e831403504d1af79749352f955fe",
+   "rule_id": "PE3",
+   "file": "skills/systematic-debugging/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2bf3785a8f7e63cd7aab1e327774d83b0395335fd206c827a789df0e3d04b65e",
+   "rule_id": "PE3",
+   "file": "skills/systematic-debugging/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a000c681c18a7a86f4f6fbf7da309f036c25c964ea193b119dd05aa03a8c1619",
+   "rule_id": "PE3",
+   "file": "tests/brainstorm-server/branding.test.js",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:90eb59fdff88847cf4414ab8248a13ffd178ea894163eefb92db650e62c85c07",
+   "rule_id": "P2",
+   "file": ".github/ISSUE_TEMPLATE/bug_report.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:10d8c0bfece80eb922f68302c9af227a99abfc9e141b45532761df453ac0095a",
+   "rule_id": "P2",
+   "file": ".github/ISSUE_TEMPLATE/feature_request.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0406ac350d17f5ebb111c68deca607cb5b273d3862ead41f3d429ab1a456635e",
+   "rule_id": "P2",
+   "file": ".github/ISSUE_TEMPLATE/platform_support.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:07d60760a1ef74e9bcd9c913a9c1691afb4c858dc55ff1e52ff269d070d7e8f3",
+   "rule_id": "P2",
+   "file": ".github/PULL_REQUEST_TEMPLATE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b1b6ceda5584817a6b2c3b45b4d6ac7ab7467de20f60fe3e1b8d617eb30d2c4a",
+   "rule_id": "P2",
+   "file": ".github/PULL_REQUEST_TEMPLATE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1d8af0ccd2794cd51df1008ea450d3274cae4977a17e09802974d91675aa9ff8",
+   "rule_id": "RA1",
+   "file": "AGENTS.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ab18dd920ca45d1143fc9cc22cd1b2a74a478a678ccee46fe67d5d3404ce7db2",
+   "rule_id": "RA2",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:00d4372c2efa1e3ef0ed8f863485b5ff61781340ba8b5cd95e2ec029b1f58624",
+   "rule_id": "RA2",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5e0f9b807a1c4a23675a3babb2e48726835c590f37dc721407d82eaad4319716",
+   "rule_id": "RA2",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3bd4b2b4d14e3f64e47453f41006e77bbf5926c32983ed8491e4f9dd39898a41",
+   "rule_id": "RA2",
+   "file": "docs/plans/2025-11-22-opencode-support-implementation.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6247d1542be8dcd6219e8400de5addaf4415c427c61ab396fa6c8d0e341d1e37",
+   "rule_id": "RA2",
+   "file": "docs/plans/2025-11-22-opencode-support-implementation.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fbdb658649b6765dd6e435eef463191636d94b3aa601d6f9d237928ccd4ddda7",
+   "rule_id": "RA2",
+   "file": "docs/plans/2025-11-22-opencode-support-implementation.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5ad9b03c8bc63f18a7864dac0996f9839d0fed7932b450d3fe72eaff6ce454ca",
+   "rule_id": "RA2",
+   "file": "docs/plans/2025-11-22-opencode-support-implementation.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1904ee6cf4126f5578f438aea13ccf0af58c1f771eabe127fdd27bbb09aa2650",
+   "rule_id": "RA2",
+   "file": "docs/plans/2025-11-22-opencode-support-implementation.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e7cb066eef8fe32833a64f640c004394883501a360ee9b352ebfa45f8c196ee4",
+   "rule_id": "RA1",
+   "file": "docs/porting-to-a-new-harness.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:eb7ea7d9e9035427d9fdd74ac3541d693b5ba354928035b4e0010fc8f7caa853",
+   "rule_id": "RA2",
+   "file": "skills/brainstorming/scripts/start-server.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:977d4658369eb3b1b1f765b015f52451e481d4dde428a718946483512d571841",
+   "rule_id": "RA2",
+   "file": "skills/brainstorming/scripts/start-server.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8edc00ad5ad0e43dcdbec4d51eda0b1aff585d13745c153b6d08390ae03fae42",
+   "rule_id": "RA2",
+   "file": "skills/brainstorming/scripts/start-server.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:20bb59d10febe39130715144515c57c600d59027c2156fb06015722f1696d679",
+   "rule_id": "RA2",
+   "file": "skills/brainstorming/scripts/start-server.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1c525c3207d26ae4caf66f85e7b78b676d5f4b42abd6dfcf3cd9d427478f9869",
+   "rule_id": "RA2",
+   "file": "skills/brainstorming/scripts/start-server.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:84b194dbe8b91ca3c49697a1cffedac9a9de4e631d6b46594fb199e60679339d",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7b6ce1aadb2871cec4b078fa39747d68343ed8c30098442596371cbfa26bdec8",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2a10c7a0fe55c6e4317b27f23d89fb12ed472d181a135579c3d18ced2c3f2fd2",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:78230826b480928aba60a7563a4880503a935f34f6539fb27acbd5360a330633",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1209db20b3596576736d0b5517741a8a85db8231b96a49b4f4f2db119a254c28",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/references/anthropic-best-practices.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e7a8e7adf6c22d4895ae8dbfdddff3249cdcdc67c23e5d1d7942163228cf51f0",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/references/testing-skills-with-subagents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:64236aba820731751f55d28ad39457a20170e0f02ce0df1299cc771ea3068900",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/references/testing-skills-with-subagents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:092544e5799e652e83dff1a94762cdfc541bec798c22a61891bb4e876a183de4",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/references/testing-skills-with-subagents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a9ce3e70bc821f8cbdcae1024baa9d7d7ea61b4c4a7c8147356bebdf78d7ffcb",
+   "rule_id": "RA1",
+   "file": "skills/writing-skills/references/testing-skills-with-subagents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:28052471c1fc6af4e475a8c3b1fa0bcdee6fbc832d3e54783fe672a178f0a5da",
+   "rule_id": "RA2",
+   "file": "tests/brainstorm-server/stop-server.test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6b21add477ed7ea29c53f8262bbb42556ee475b91e4ed60d1e8ec730d73e7778",
+   "rule_id": "RA2",
+   "file": "tests/brainstorm-server/stop-server.test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6d6525def14e3573f711c62d666894105c61a39cef20c799a3c1cb92bdc01cc3",
+   "rule_id": "RA2",
+   "file": "tests/brainstorm-server/stop-server.test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cfa934a8e6ec2b77024cd065f6057a26e050182057e483ca10028e6104cb57fb",
+   "rule_id": "RA2",
+   "file": "tests/brainstorm-server/stop-server.test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5edf90d24e1d2ae877a4117df53c4bae1d171791d8527c74d6f9fc536613e15f",
+   "rule_id": "RA2",
+   "file": "tests/brainstorm-server/stop-server.test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0fe469c8ef5d46529ae08aea32f245a97d2a59141686419f8f8e9d77d8292486",
+   "rule_id": "RA2",
+   "file": "tests/brainstorm-server/stop-server.test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:74555959b80b87d05ee84ea9aa13cd1372c97abed407c6821d6a115ec0ce98ee",
+   "rule_id": "RA2",
+   "file": "tests/brainstorm-server/windows-lifecycle.test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9d9cfd3c55452ab099caab0430e5b63cd782bc84de771da25b568f47104e037f",
+   "rule_id": "SC1",
+   "file": "tests/brainstorm-server/package-lock.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a8641f599ba5a822ba381681f934915930e8a14a181e69d78018c52c5df2444e",
+   "rule_id": "SC1",
+   "file": "tests/brainstorm-server/package-lock.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:35d7f1c6570bbf083b39de32bb9ffac85c4dd6b7b62c91a3867ab5ab836c6e45",
+   "rule_id": "SC1",
+   "file": "tests/brainstorm-server/package.json",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:046d144d2799064444c7ed0495e3ba4b0f2419fa00ce8ae07c0e4e8da0dddf5f",
+   "rule_id": "SC9",
+   "file": ".hermes-plugin/__init__.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:413a3e76e6dccbe7af88b1a70da75f133024eb5beab8d58e40260c1587430b13",
+   "rule_id": "SC9",
+   "file": ".opencode/plugins/superpowers.js",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:922c4c8225031e38d395fd7e751726d02253734bf68bdc58dcfadf02d94ebea7",
+   "rule_id": "SC9",
+   "file": ".pi/extensions/superpowers.ts",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e5bf081c6214bf22a2602fe8183f2e3c6d4884d993b0ea698835c54eef1af029",
+   "rule_id": "TM1",
+   "file": ".opencode/INSTALL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e57adea56b7882639a56b7a306fefd6e5c0d8b8a4d13a8a385bda747b4a48ab7",
+   "rule_id": "TM1",
+   "file": ".opencode/INSTALL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:10cb3661bbf3fda21d57e14a11faf45a75be8d70e41323dc4b850255bcedc6fb",
+   "rule_id": "TM1",
+   "file": ".opencode/INSTALL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e644a58a18f09bed140d243e5f6ec9460e2a43b9582b3d0fa7cf1d68b90da046",
+   "rule_id": "TM1",
+   "file": ".opencode/INSTALL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6b6aa1789692dbafd94e8d6cad418c49160438871d7f729553ff3b4528032fdb",
+   "rule_id": "TM1",
+   "file": ".opencode/INSTALL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:52055820d861ee27edb63486f67d04900972e2410a710381361f426e32b3b7e3",
+   "rule_id": "TM1",
+   "file": "RELEASE-NOTES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d815ea0ddd74440cad1d323b67e2e9c1f8eb3d5143868260d25b4cefcb277575",
+   "rule_id": "TM1",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:560d49bdfaec10610b7fbc76756e78d8f1f9fc541becdd84d7987817da7825b8",
+   "rule_id": "TM1",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b573f1f795c53f4dfe9e5f91cb11ae3fa467e3d74634b8510312beba310a0cce",
+   "rule_id": "TM1",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:abfc3676d355624a7d72dd78fc0e3951201c06abb25efc6cf8eee33ce9e7d307",
+   "rule_id": "TM1",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b68f1a7d82fb98cb52305e85d7ca1f5fcdcbeb7e1f5109f29aa86eabea5e8ce6",
+   "rule_id": "TM1",
+   "file": "docs/README.opencode.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cdd97e5a6ffbdf9e35550509d200ba6024f7fec07bd67d2270beb233f3bb156a",
+   "rule_id": "TM1",
+   "file": "docs/superpowers/specs/2026-07-06-sdd-plan-scoped-workspace.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d6149dff58319b9ca89ad3139b27ba7db942abd80e6232f6ebe388b562b81a39",
+   "rule_id": "TM1",
+   "file": "skills/brainstorming/scripts/stop-server.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:954dccd8a083638c9203e86387d76a53fbb8a172bbd68db3171b94af77b7813f",
+   "rule_id": "TM1",
+   "file": "skills/executing-plans/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f301f10f1f1d2a53eccf223359b4f0fb588995fd33cffc280f27b22d8b83053d",
+   "rule_id": "TM1",
+   "file": "skills/finishing-a-development-branch/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7c93d59b2a4dc12e5d0d4a0e17445986bf5ab5fd159c8eef8dca6a26e7c81b42",
+   "rule_id": "TM1",
+   "file": "skills/subagent-driven-development/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9fe671af4514d2578914ca524b37b79c0216642eda117bab737c2efac939e00f",
+   "rule_id": "TM1",
+   "file": "tests/antigravity/test-logo.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:35419c739feb040fe487c3dbdbeba81611648e93d960dab01bf0aec8e6077ba4",
+   "rule_id": "TM1",
+   "file": "tests/brainstorm-server/start-server.test.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1bc450be9e9f295f7d20f7806489fc22cb6a53bda93c85ae99a040a3536b74fa",
+   "rule_id": "TM1",
+   "file": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:300d5ef84005b87374a6a474f0b6d37ea0e4c6b6f71903bce7d56ce0f10f74e0",
+   "rule_id": "TM2",
+   "file": "tests/hooks/test-run-hook-cmd-windows.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:84da363db9d4ce3743685bbe6a35949fec027c75bed1cd75c7b56ab1493dfff6",
+   "rule_id": "TM1",
+   "file": "tests/systematic-debugging/test-find-polluter.sh",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:d19b15a3132f0951e6b5ba363aec9dac5fdfaa45f633b948c3de313f1445588c",
+   "rule_id": "LP3",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b2e7c1d8756fbf6cb99a4a98255e16b92a099e5341e6a057b2fc23a70988218e",
+   "rule_id": "RP1",
+   "file": "data/stacks/astro.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0597b86555746a95bc55e6c9d99c07ff9283f0eb8d286439e9e5e99592308771",
+   "rule_id": "RP1",
+   "file": "data/stacks/astro.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0570f07917a71d449c84835e37d185d74f8fcf13d79092058386ac3dc3748afc",
+   "rule_id": "RP1",
+   "file": "data/stacks/astro.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e68df5d18ff4b2ba7f1e70c8aae457de0d4a0c21921fc70775bc53739476138f",
+   "rule_id": "RP1",
+   "file": "data/stacks/astro.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8edd2b5138663956788d66b85e221f4311c95a67013aa100fc343391dd4c1444",
+   "rule_id": "RP1",
+   "file": "data/stacks/shadcn.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1f225a7386bdb1603210eb26fbc1faadbc9ae52b1b183e9ba609ccf36b3b629d",
+   "rule_id": "RP1",
+   "file": "data/stacks/shadcn.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5447d580f82632599d44ecd66c0ab2e6e3c500fa3a483142d406e73c9a9b2f50",
+   "rule_id": "RP1",
+   "file": "data/stacks/shadcn.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0be9858e170c62ab279fbe6169341ca0ba6960e164d9bb106168658e76a96f63",
+   "rule_id": "RP1",
+   "file": "data/stacks/shadcn.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:af029d39145ae331d67f3b44c0ccf9fd23e9b92c5fbdd990e11321f8c883ba33",
+   "rule_id": "RP1",
+   "file": "data/stacks/shadcn.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:367b368714f83946c3e7a66e01e4b411535475b03057a9a9bf834de6786e3ffd",
+   "rule_id": "RP1",
+   "file": "data/stacks/shadcn.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b647e1c05a7d96fa0453bbee6e162995dfe2bc4bdc8bc36283ca7cc1d635540c",
+   "rule_id": "RP1",
+   "file": "data/stacks/shadcn.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:978724c95a4f3e3e7c27908e883a8486d4efbb3ad440bf89be08947d6d33d0ba",
+   "rule_id": "RP1",
+   "file": "data/stacks/vue.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2915a16887b71e42468f64ab82b1c16a6af0c90f043ee2550d758416bb0c24b1",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:43c759bb781a9ebc9031014c031a30b6c100dce210a93a5e8a141a6414f21a94",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f144163fe9354c1af859194079bf76336ccbe14163e382eb228b18d4df4e5e86",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:284fa6e8b078f506a0f2fbffb31e16fb6a63589d1dfde5c56bbe27d4a19f878e",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9c13aab7257dc9813199ca89027fd35fb07c549c833dac9c00f0fa1fdddb976b",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:49d22b0fef455f26aa085b63f8531b96d78a21f0175914cbb972d11acaaf7c64",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7d6ffc0791bc9c6793d14662edb35994396cc48e95c52e3329c29bf294e64cbc",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5a204cac058b66adae2fdd2e1333e13cf84b055db0bb2feb38d69641612d4d16",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:15f83f7da05daadc7028d494039d96a48d6a8c5a382956d66edcce5f7619a1ed",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ec462860f03d44d231169903f9be3199c3a680ea709c95941474648e77c72983",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0510e1f4bcb9f7afeebbc0bc799d0279c30de7b21217924a918b1fb2193b6014",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a355e6865aec45788a1ba744fc401375686ba9e7854b4d41ed21e064991ab021",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f5ad0ed30f23d5bdfd17743f2cb3ce8519066f4d18410fdfa65d4a00af689cca",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8f9e529897f7cd85556b79bac9894ad3c6e4abfeaca4b0a14e6dc73309a2ec24",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:09477cb7aa75f2eb26c71edf7cdf9234435c500d0a2662a250139dc9f99ba6a7",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9e5ea446d4361e200b55fb135497fc655f34a303f9caa5cd12ef8aac82472ee3",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2d45c15b367ffd741e55a5d0dd2038cc2b7ff3e7088bcc9a85fb38b1712415fe",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1a2e467c6f116f573a9d37df5a638641c84e8af5bb41023b2addd80e660ae099",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b9931e005e613898862538b3e1885b06f1d1d6e13384d4cc50ed9ccb7070b750",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:577ba0f5d8dd31a12d71ab3e17bca973b3fa6a6dc7305f28b481bbbfbf4f197e",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:89e1770201487047d0f9d2d45a2127879469feacac3d44e3b0601650d631ac92",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2154860595689b0bb44aa3c66b74b251e1fa9acce193ef0cf987064d6dfeffb8",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3e0e57edd627a13d4c1f024ee44d30bcaf2bfc13d59b020d97ce4e40b4a85142",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a42f5e72ef41ab9dc2dbd7cd823af2008c1c9cfc932c3de74715b77749430f91",
+   "rule_id": "E1",
+   "file": "data/stacks/flutter.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:87b6dbe797570621e8be1bdbd4917be196611e0c7b0f97e08c816fc70972b4a3",
+   "rule_id": "EA2",
+   "file": "data/app-interface.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:abce8f9e5019944a5acc3c9a9a3bc75d63119600b84fe4a80f507f07136b6b78",
+   "rule_id": "EA2",
+   "file": "data/stacks/avalonia.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1598725f81fc5bb3a3d0451746540b2d54359c453157f57e58109e7a97945113",
+   "rule_id": "EA2",
+   "file": "data/stacks/nuxt-ui.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:112c59acbaf23e654fa073265e2772f15dae92f24f50ef7c8b28e2a38848a9b8",
+   "rule_id": "EA2",
+   "file": "data/stacks/react-native.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1b8bdddf95aa99edb48311a617e7618b51a8e0de13a25da412a330c247a9ca1e",
+   "rule_id": "EA2",
+   "file": "data/ui-reasoning.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:de5e829d7ed0b419992a2f410521497e6ba2d6c575b0bd7f30bdaf3363e4e68b",
+   "rule_id": "EA2",
+   "file": "data/ux-guidelines.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fb9a20f24276c2db2de90b4eb5b6c1049b29ae0faa43e81d17f4e17a2fea093f",
+   "rule_id": "EA2",
+   "file": "data/ux-guidelines.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:00a505aa14efd0c6da8314df3624cbf2b4e2418d5802a5765f2c958072694459",
+   "rule_id": "EA2",
+   "file": "data/ux-guidelines.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d2c336f6690b5cbaefd01fc7a4eeb37018a0314affb131bc1a16099cdc72150b",
+   "rule_id": "EA2",
+   "file": "references/pro-rules.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:282dbef28344f16f00a1544081941f688be8940c3e3af545f47f282054fb6534",
+   "rule_id": "MP3",
+   "file": "data/stacks/javafx.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:28032388a937f09a04600fd14d34a47af2fe38ab4c0c07156ae4e2559d5165b5",
+   "rule_id": "OH1",
+   "file": "data/react-performance.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ae235130447f4bb9f8b09fbf05e95229ea71d6d77c195a5851cbfe41e3eb2811",
+   "rule_id": "OH1",
+   "file": "data/stacks/nextjs.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5d023a1ff965eb554d5a7b11911949b72fc021ffa9dcccb4d98880aa596c1843",
+   "rule_id": "PE3",
+   "file": "data/products.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6100d45d7c09e27c374a8fdf5e32a541494b689b25be96da5ac32947d2dfe666",
+   "rule_id": "PE3",
+   "file": "data/stacks/nextjs.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:715ff10011f7ecb8a58859499de664323cd09406fd4798639805b06b17cf389d",
+   "rule_id": "PE3",
+   "file": "data/stacks/nextjs.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:85aa912ddb612fe33f8a735f7cc5d31332422c2447c14be9a07fa71173cf6aab",
+   "rule_id": "PE3",
+   "file": "data/stacks/nextjs.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6ebbe1e1f18046c400dd3e412f9ab65c349c864255e5d9328f067ba5c708bd16",
+   "rule_id": "PE3",
+   "file": "data/stacks/nextjs.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f35ca51bcb7170b44db9a8cd5ce93bcc4e52db664bd92854895c7b9583cef061",
+   "rule_id": "PE3",
+   "file": "data/stacks/nextjs.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:61f60e205b4d4f6e31086b69fa5cd09f03dbeefd2ffc8d28582c98585784d8f4",
+   "rule_id": "PE1",
+   "file": "data/ux-guidelines.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:14f0effc3210bd8031084f007082bc6d57d23891f262b9b11eff58975ed13a8e",
+   "rule_id": "P1",
+   "file": "data/ux-guidelines.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2424b44105611fed9bd208835b7b77942fa1dbc9a932d0016b172005fb900e92",
+   "rule_id": "TM3",
+   "file": "data/stacks/nextjs.csv",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

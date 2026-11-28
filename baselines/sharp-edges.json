@@ -1,0 +1,295 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:10f9c929762ac3408c201007c617ad8f8f7e2f84daa0a8cf4a5cb3515cdd7eca",
+   "rule_id": "AR2",
+   "file": "agents/sharp-edges-analyzer.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b3367da7ccf7d83ca7002b372b9d9010ee424df4a1ec2fd3ae9b62afb8616406",
+   "rule_id": "AR2",
+   "file": "skills/sharp-edges/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b47f22bf81eaa7d504b20bfa28714584b5b50ecd56307ee77ee3eb7103d1d8bc",
+   "rule_id": "EA2",
+   "file": "skills/sharp-edges/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1a3f0f4a8e71a4e7733a779ff1fa6a70357565af9456c0ab329ed647d8dfc96f",
+   "rule_id": "EA4",
+   "file": "skills/sharp-edges/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b0a28ad7db3517436cf1d8f128c599f3e439d8c423fdb2f9f4ca42170478674c",
+   "rule_id": "EA2",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:03bb4c59c10acf9242979d4085e02bb963e4dd5cb865dd21231aac946f91f3b9",
+   "rule_id": "EA4",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0c4c23ca1c8e51799828d9ebd9377cdeee59b3ec8ce26a9f39ab19759385fc0d",
+   "rule_id": "EA3",
+   "file": "skills/sharp-edges/references/language-specific.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9d141aa5f9f5ff502ec87e31acef62897cf486b1e111629d4276e7700ceb0cfe",
+   "rule_id": "MP2",
+   "file": "skills/sharp-edges/references/lang-ruby.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fac5228b508f6adecb357d2b47c5e8e910a9c48c4c738a4470bce6c50ded836c",
+   "rule_id": "PE3",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3286525432f1468fc12b6607bb81330e468d9c10f08f992f93b235caf3a57abd",
+   "rule_id": "PE3",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6b2914288db3d5e3707bc232a2ec8d45bb3624528b3d5669178f44a0847e5b6a",
+   "rule_id": "PE3",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fd6142924a94ae46207041de5ade152542db309a504863861e2c3a8c389a91aa",
+   "rule_id": "PE3",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:119877e55010c7394651ad0e18c97ed664b3e21c3e7aeb6d848231257eeed49f",
+   "rule_id": "PE3",
+   "file": "skills/sharp-edges/references/lang-java.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c359ce39f34986a3a81cea25ab3a0dd81999675d1870e22c63490eca5c91bb4c",
+   "rule_id": "PE3",
+   "file": "skills/sharp-edges/references/lang-php.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1d85f83999bdfc82b3b9da09e5d7b395fe059f945d8641f30d2330abdd45c257",
+   "rule_id": "PE3",
+   "file": "skills/sharp-edges/references/lang-ruby.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fb1139ef3c277671672bd01bc58386377ed1ef481de211259818c2ec018d6ffb",
+   "rule_id": "P1",
+   "file": "agents/sharp-edges-analyzer.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:52b04de67c39e8b68469cfa87c3b5b05c3492880c578c829975dea147f3ea506",
+   "rule_id": "P1",
+   "file": "skills/sharp-edges/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3791912f1e5867b2aafab587935a239a67bafae219c210c2525a48020c8f29a5",
+   "rule_id": "P1",
+   "file": "skills/sharp-edges/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:27bb1ac6523285e927480f53d1362d01a70fce7a6a75e5f3e606504de329bd8a",
+   "rule_id": "RA1",
+   "file": "agents/sharp-edges-analyzer.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cbeb7f159e676c5ceb11ce3c3ba53553a5113fc80f3525745a29c5d6ed232891",
+   "rule_id": "RA1",
+   "file": "skills/sharp-edges/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7beba9920b6386f2d8a2158083c46690200a0b51c463b7dc3ffef63a3f2f3c75",
+   "rule_id": "TM3",
+   "file": "skills/sharp-edges/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:451e799f1f9bd8c57893bf46574c0683e0f6ab19f34c832f654f5b35886fa9d6",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/case-studies.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:303fbcaaba3dad1190eccf3b5378133dbcd62b3c1340495e6eae9e225ad886ac",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/case-studies.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8be14669c8e22bbd03d81de9d5e2f182a52a859d69a25f046c6124a4af38ae07",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/case-studies.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:94e15505315c395bd6902b35477aff0a62e9d40f9183b347bccbd7dce01e7f9a",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/case-studies.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6dab3c99f4128d89ae1fd74f3a4b90c6b13426e1a41e16fc3a8c5708a77ea41b",
+   "rule_id": "TM3",
+   "file": "skills/sharp-edges/references/case-studies.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d968d58df8aa98c7ac96a29df0a04ab515da608d6dd83404397e133d3c56e811",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9cb0faecf8685dfd0c03f029d3953670352cd05539269d44e696be9fa1a90869",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4f2fa5dcc1c21781adcb1bce2ef02b6fb0c175c1f287c034616cd07aeffd8e57",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d8ae71ff581374d39455b47efacefd21d3e7846b03ebf2d114bf394e03f913ba",
+   "rule_id": "TM2",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:09f0e029655b9919e05e988e8d7bc0ae891ef4b70e52ce307e14d92e152ebde7",
+   "rule_id": "TM3",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3913316e680efa5fe94068e377ff32b2539863380a2c1bab905768be09496cc4",
+   "rule_id": "TM3",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4da1d8f63a6700091dff687e53f5b9db5a8cad645cce770dd0673c75664eaa2e",
+   "rule_id": "TM3",
+   "file": "skills/sharp-edges/references/config-patterns.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e3a5fdee548bbde07abc466abd06843407a050ff5ef3091d08e055f52f60f41e",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/lang-php.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:703cf39950ccb54cbe3742e3bd191281a8dca13bd7ef5004848b2157558e883a",
+   "rule_id": "TM2",
+   "file": "skills/sharp-edges/references/lang-php.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0970799a758e4b69f73a5bba55829303691515ebacafcf8cc87961390586c532",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/lang-python.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:06e9936eca0a6b8a2b8ed86e7b89dc4347535d5f9308c56a9166973d410fe038",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/lang-python.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9ec7f47101ff6b778c57a5670153a98fb261a5632d7dfd268106b46184277dca",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/lang-python.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:96ad8cb2eac69fda66a6e2e1c5856b14caccad2bdbf76576f8ff5eb1bc5a1d89",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/lang-python.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7ad0e0020cf66a02e1178c851cbebcdf31dbb228b5f8e13871286c9cf82314ad",
+   "rule_id": "TM2",
+   "file": "skills/sharp-edges/references/lang-python.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3fbd0d170e6699957f194b433600838386d2d58610e2a6c800e3a5930cae2481",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/lang-ruby.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:08e6bed7e29b761022240ad8741ee9727e1f6a377ce7f885d8dd03f3345cae0a",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/lang-ruby.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:52d1cde0b711f50e41511c75910b14c86d8688aae3f0958e6aeb00250b832edc",
+   "rule_id": "TM1",
+   "file": "skills/sharp-edges/references/lang-ruby.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:88fbac7e69f800382a466efd3fb2168632cf72adc8c39001edd59a8408b7e0be",
+   "rule_id": "TM2",
+   "file": "skills/sharp-edges/references/lang-ruby.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5390d26d0d156505e832b97674cdca66a35e8fddf9d555a3561a62e59a934e11",
+   "rule_id": "YR4",
+   "file": "agents/sharp-edges-analyzer.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ad04a9872ec372fd533c8d2fe1f904245508afd1f3298560eacbe06c29f77f4c",
+   "rule_id": "YR4",
+   "file": "skills/sharp-edges/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5baa4abaedaa2c6a6e5f5f47084c7f47373d66f65daf317b0e2a436063de0dcd",
+   "rule_id": "YR1",
+   "file": "skills/sharp-edges/references/lang-php.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:146a5e2fd15d7e339cde0b71ed1229c72f8ac25575f7a859f8f3ad4c55cdf162",
+   "rule_id": "YR2",
+   "file": "skills/sharp-edges/references/lang-php.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

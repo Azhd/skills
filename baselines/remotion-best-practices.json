@@ -1,0 +1,397 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:eff46457154af6145f3d1b0695fba4a50acda04534bc8f56246971ae046fc16c",
+   "rule_id": "LP3",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3f94ba6694eb88e38fb44e32d41e62e79d7c57cc140b518fe621ceaabe73cc14",
+   "rule_id": "RP1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:09b58c72ecdaa69c8bc1e1994f72e270b944dcbddf4fc91f45c7fddefd2dce5b",
+   "rule_id": "RP1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9a91686248fa0d7d218a0b57173fb451ce0c9bc2c0464561cccce102777eaff1",
+   "rule_id": "RP1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:816e65867223a723f6aaa0b3b4596c8f023b4bb13f56265b5ec412b57a9a32ef",
+   "rule_id": "RP1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4980679f80c4406a2d904305ca677b93e5e3ef5e5344ace8f8f793b371e1beb8",
+   "rule_id": "RP1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e65e46f288369f5875b5efc270f7220688461691efe8a3d1af33acd1cb832370",
+   "rule_id": "RP1",
+   "file": "remotion-captions/display-captions.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4fb13af64a7f0340e2e8900cd95c1d0692965e83c12d23b89a14707849398936",
+   "rule_id": "RP1",
+   "file": "remotion-captions/import-srt-captions.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0006383f832a9c32aef518426fb369d50828c09317e40ef697818ac261be6b74",
+   "rule_id": "RP1",
+   "file": "remotion-captions/transcribe-captions.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:61047a8b99cf02dc64008b3c463c1d8a2214f29d074d578a745aa693f395c1a3",
+   "rule_id": "RP1",
+   "file": "remotion-create/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7cabfd90d91ce71226c0cdb6ea8590c2e12efe276a460e7fefe8ecaf32276cc0",
+   "rule_id": "RP1",
+   "file": "remotion-create/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8c44d2a4860c4c385c841dbd807e73861bfef671ead685d464a3616ecf214157",
+   "rule_id": "RP1",
+   "file": "remotion-markup/3d.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:17e40c205f37ee06d8bcf684eb5bbfa7ff108e59a2caf9198f59e20555648647",
+   "rule_id": "RP1",
+   "file": "remotion-markup/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1518f9275b963b7748250a7e7311123b5cf3584b5de4ed3b7cbc87f7ac5632c8",
+   "rule_id": "RP1",
+   "file": "remotion-markup/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8595068020a9066c43f3bc470faf4559b331c7e3c9f194f25db5b87b1a0472a7",
+   "rule_id": "RP1",
+   "file": "remotion-markup/audio-visualization.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2924ce12dae69ca9e64e128f9239f430f1604c4bcfaf72ea40f5a7be3c464f49",
+   "rule_id": "RP1",
+   "file": "remotion-markup/audio.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:bfe2435359072249b7c0a57f541f26fa0a3416e5f7f6a04efc465ee096fb1209",
+   "rule_id": "RP1",
+   "file": "remotion-markup/effects.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:bded645e07a3d2008596e6830a6bfef9682450438592917317569def4c4a4b01",
+   "rule_id": "RP1",
+   "file": "remotion-markup/embedding-videos.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2a7e178b124480e97e060a9591b887d9fb57c101f49c210c5ab7222b6451fb60",
+   "rule_id": "RP1",
+   "file": "remotion-markup/ffmpeg.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:90e0b0e394e512475680aeac737dc4eda13f863a7c99c4a19b03d75141f95641",
+   "rule_id": "RP1",
+   "file": "remotion-markup/ffmpeg.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b271e4589c2e9f620c27ed58a6d86eb8d490c5bd93dfc20554c73d66a6def1ae",
+   "rule_id": "RP1",
+   "file": "remotion-markup/ffmpeg.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6d4ac5e250022093653e5afbc4a592650064c899d506e7ee5d97f56823b2b137",
+   "rule_id": "RP1",
+   "file": "remotion-markup/ffmpeg.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b5faf5bc6da1ecd6c7727365351256f05c5b3be495714335abd473c2140f17f2",
+   "rule_id": "RP1",
+   "file": "remotion-markup/gifs.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:bb93843144bed307e5460fbc5ebf76e69ec1492435d1b563c5866734af3619a1",
+   "rule_id": "RP1",
+   "file": "remotion-markup/gifs.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6eb8a27e35fe601af568225ed32a705c6f7524c50b1bbbb9acb1d8e0d744ef93",
+   "rule_id": "RP1",
+   "file": "remotion-markup/google-fonts.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3c26c22540b8e4fb215bd73cd66d068177edb7ad79552b9d55971e044b4fa878",
+   "rule_id": "RP1",
+   "file": "remotion-markup/html-in-canvas.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2cd4d645e1365e77760883545156faeacf6c5e73912f392f191fbb8d2f4370e0",
+   "rule_id": "RP1",
+   "file": "remotion-markup/light-leaks.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:57497ed61243f9f4d650344770ba55fe40c22d1c666dee9f9b7320c9a55ae3fc",
+   "rule_id": "RP1",
+   "file": "remotion-markup/light-leaks.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:51b35ba45cfd6bd9e9fb27c484a776163d61f40c81a414da8e485185e45dd068",
+   "rule_id": "RP1",
+   "file": "remotion-markup/local-fonts.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9cd1230fc3162a890fbbedf84e8eb05b80a233f9d4228519e46bff21f71c89a5",
+   "rule_id": "RP1",
+   "file": "remotion-markup/lottie.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7502da33d5b0f6da8c0b88660eb6e967d058d6f580728e32e258fe7c573ac9b1",
+   "rule_id": "RP1",
+   "file": "remotion-markup/measuring-text.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f5f669836fdc5a72773c498416d0aaf5d314c404990903c59c8d7ca0cf3ab9eb",
+   "rule_id": "RP1",
+   "file": "remotion-markup/motion-blur.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c1ff5b88a11cf672ca3b139e58b50190bd8e22069ac47d1c2f7895243d2c848c",
+   "rule_id": "RP1",
+   "file": "remotion-markup/parameters.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4486860cb16d9dbbd80e3674fdc2dfad64177f084d2e291cc30a23b724fb1575",
+   "rule_id": "RP1",
+   "file": "remotion-markup/silence-detection.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:13a6d622c296403f998f26f4f0475fa79373e537769e8c74ecfe2e56730025c4",
+   "rule_id": "RP1",
+   "file": "remotion-markup/silence-detection.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:052f235d88facf1f97579a6f24356c7e35356525f417d9036122fec15698867b",
+   "rule_id": "RP1",
+   "file": "remotion-render/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:99709a78c677182041766a8ac372d63fff8eabd4c7adfe0ed0375f197858ed55",
+   "rule_id": "RP1",
+   "file": "remotion-render/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3fe237efecb624674a92dc320700aede90de0f7751431a2841b074f6884a3c7c",
+   "rule_id": "RP1",
+   "file": "remotion-render/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:dfd969858ebada4827b01b49576cd1b0126a1b1ff4b8885a6949e214a3bbceb3",
+   "rule_id": "RP1",
+   "file": "remotion-render/transparent-videos.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0d3acc8b1a75769536c70e29a625d6c23414aa3344015d353d861b5c0658e643",
+   "rule_id": "RP1",
+   "file": "remotion-render/transparent-videos.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:02ec9a5d1668ec55a1fa89542070edfae7a6840b43f705c41b5e5bf937d26fd9",
+   "rule_id": "RP1",
+   "file": "remotion-saas/rendering.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:01ccb0b221c9e12ebb907d3e1f884d884091f0df670f7af5bb70e52cb2004197",
+   "rule_id": "RP1",
+   "file": "remotion-saas/rendering.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cce6099989aadc3c0cb1a2ae22818fa0864147b7409f3236c5d4fc2c5bca9dd7",
+   "rule_id": "RP1",
+   "file": "remotion-saas/rendering.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3a2171c6ecffd6e2f417e954499e2a5d508aa9473b25d892eec79b130900b08d",
+   "rule_id": "RP1",
+   "file": "remotion-saas/rendering.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2494a9cfd9e8150a5d6798094ac58b44c56f4a9866f04f97220f9a6cd989638a",
+   "rule_id": "RP1",
+   "file": "remotion-studio/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5ea9ed13607bf3d58a50c9a1955e3c31f646011a206a23d952b47f88403825f1",
+   "rule_id": "RP1",
+   "file": "remotion-studio/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7cad05ea421c256ccc6565b237cb6d33ce009a9ee70bd318e4d5e2ff66da460c",
+   "rule_id": "RP1",
+   "file": "remotion-upgrade/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:15c13a91228a0230e953779251a9e809b4fb4dc44e8879eb47287ec002b1803f",
+   "rule_id": "RP1",
+   "file": "remotion-upgrade/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:164572f7c95f07060111330353392e5a3745b218339ba64d1653717838fdd9a6",
+   "rule_id": "RP1",
+   "file": "remotion-upgrade/REFERENCE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:851ae70de307c99d6847b61ef06675cc8bf73691c58d3dbc6008095f88e45769",
+   "rule_id": "E1",
+   "file": "remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:11497ef73ce325ea813bf39cc72387ee4c298f73751e329773f091758c69ee5b",
+   "rule_id": "E1",
+   "file": "remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e39c0494d3b523dc8d6e66a511ffc521accec9566d1c9e19f397d5dd11f5e5bc",
+   "rule_id": "E1",
+   "file": "remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d1d5c106eaffbda52c226a52c6515551620c0f5c28a796433d9511fb198671db",
+   "rule_id": "E1",
+   "file": "remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f7f094b37aec6a30bfe60b419222aa0967aee7a9804268694b96ae84bdb16fae",
+   "rule_id": "E1",
+   "file": "remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cb49c8c59912a32c737fae7956cd8e08fff92efb6cd53d10d8cb323a7a99edf9",
+   "rule_id": "E1",
+   "file": "remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0286c4fe889fea912ae74b4f480bb617200b88af3616e4d6936b541525370106",
+   "rule_id": "E1",
+   "file": "remotion-markup/voiceover.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3c682f06f17fa86786f03109602fc44cf958cf4dffc10d9fb274dfe270f7a455",
+   "rule_id": "EA4",
+   "file": "remotion-markup/gifs.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:aaa2c286784a40232d6da1849b022ecfea61df099cac3d25fd83a1b1480d0b45",
+   "rule_id": "EA2",
+   "file": "remotion-saas/rendering.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7633d77a62c0aadf8a0fe191ca766ad732fcede7f360273420141abeb8f0d3db",
+   "rule_id": "PE3",
+   "file": "remotion-maps/techniques/mapbox/TECHNIQUE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a3c061bfa8e281fc03a2278b93f8a4891f0b0228ed7c53c76cde4e9e387b8407",
+   "rule_id": "PE3",
+   "file": "remotion-maps/techniques/mapbox/TECHNIQUE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4ceb54ec1c77b0a0fa0718cfd7a55a36dccdaeaddda7ce1abff6b5b87cf28113",
+   "rule_id": "PE3",
+   "file": "remotion-maps/techniques/mapbox/TECHNIQUE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:50a5a57ba6ce502d0623907ae42db529f9ca492af285480265056d059c0c90a4",
+   "rule_id": "PE3",
+   "file": "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fbad96d856ae106415460fbc901849ccdf97536b43e48e712f13888feba812d7",
+   "rule_id": "PE3",
+   "file": "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2c1495829e6e2034940888598f1662de46c82744547c4cfc46d2cc815754b548",
+   "rule_id": "PE3",
+   "file": "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e413eafb200ddd54debdf1c26b90f4f15364215c1f4acecaba50399aebcbebb9",
+   "rule_id": "AE1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:331b80b5d6a28c0193ea070e4dcc3f3475b5b7f49ced581558cd588f9b0ffac5",
+   "rule_id": "TT3",
+   "file": "consultar_ias.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d67a9b9c883a34b9d10194ac8c8f41d4759e7d8e855601cf8018f1706f1c4ac9",
+   "rule_id": "TT3",
+   "file": "consultar_ias.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:63ad0e5df360c3ee7ac3971a4f856dd8aab42b4ca0dd54a752125127989207a6",
+   "rule_id": "E1",
+   "file": "consultar_ias.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e656c4f3ba9e9f479eb31325c0a717955a28c0bc9aa5cec9a83f258b97eef97e",
+   "rule_id": "PE3",
+   "file": "consultar_ias.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

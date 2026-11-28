@@ -1,0 +1,1027 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:b886e05ee14ee48e55aef8d2445fc833204250e332b9fb0dde0aa48f18a1677e",
+   "rule_id": "AST4",
+   "file": "skills/docx/scripts/accept_changes.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3859add1560a3aa3fc5671e049d403a670eb4b9b879ba6d719c24695dea86e73",
+   "rule_id": "AST4",
+   "file": "skills/docx/scripts/accept_changes.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1b5408738fdcf0b0e534aad7acd2006561ffe8c11313d66e34ad0718b6cc2c5e",
+   "rule_id": "AST4",
+   "file": "skills/docx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ed37384013d3d6d7bf3690de8d95d3f80a809c63ee1f67638a57f2e267c185bb",
+   "rule_id": "AST4",
+   "file": "skills/docx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3557b315108ef5ead25143bb7ab38967d8270a40bc6e9f52cd1c6922796765bb",
+   "rule_id": "AST4",
+   "file": "skills/pptx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5f86eff5603a0004f4bd10c87a0394720d6b43c6c9c804656aac9051db745f95",
+   "rule_id": "AST4",
+   "file": "skills/pptx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3b7a74e2fc37e584ef5a8fe66e35355941972bd4d5c0ba23b002d4c0b885d394",
+   "rule_id": "AST4",
+   "file": "skills/pptx/scripts/thumbnail.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2eca551a46b7381d89471dc91d29d9c2b2fd5a89fea4f20420b3c1812ea0d5bc",
+   "rule_id": "AST4",
+   "file": "skills/skill-creator/eval-viewer/generate_review.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c5e4f144a27b947ae45bd7ec63b1c436ae9af065eb23d5dde415989344457b43",
+   "rule_id": "AST4",
+   "file": "skills/skill-creator/scripts/improve_description.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:86501b618d846fb222e9152a82ab3aa4afa6eb41be2808e5688456a92b9029aa",
+   "rule_id": "AST4",
+   "file": "skills/skill-creator/scripts/run_eval.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:47f8d12d9e941df396c86a8c1700483dba8b7e6d18d46489bf3a130ca03985af",
+   "rule_id": "AST4",
+   "file": "skills/webapp-testing/scripts/with_server.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8dbb7fc9a395945b23b6b496f5873e58f69fdde25080f010419ceeb7f757c0f3",
+   "rule_id": "AST4",
+   "file": "skills/webapp-testing/scripts/with_server.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:186a5dbb63037fc3d06040ef68d3b770024f90b55b7bd65bd63426019bec55f5",
+   "rule_id": "AST4",
+   "file": "skills/xlsx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:25a3418b34ce94f404629fd7d827f377af337ad41f5e011d24216e5d189c86bb",
+   "rule_id": "AST4",
+   "file": "skills/xlsx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2e164883c586944af67665984d12b901dd366b50c4a2a05fea5f873fa00557d7",
+   "rule_id": "AST4",
+   "file": "skills/xlsx/scripts/recalc.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:06ea25e6adffa2d9043211406a84e1ef0be0175331c10e9937f8e0da4a7f23e3",
+   "rule_id": "AST4",
+   "file": "skills/xlsx/scripts/recalc.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:aa742e1070c8af6ecd50a0b866c03d81895a2fef2ee8763bb99f7c3cf91da6b8",
+   "rule_id": "RP1",
+   "file": "skills/claude-api/shared/managed-agents-self-hosted-sandboxes.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:bdaabf0042d61b68ae979f93a0d5f0eda78307214b66e1d9818c1696fa5592c9",
+   "rule_id": "RP1",
+   "file": "skills/mcp-builder/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:80d49c152c818bddfed6b029142d7feed79c075d0450496b0837ed08a329bb95",
+   "rule_id": "RP1",
+   "file": "skills/mcp-builder/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b8803f1ede077658a54580c02c6b281151713380ba5cdc9751efe96bb64ee213",
+   "rule_id": "RP1",
+   "file": "skills/mcp-builder/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6deb033717cfb0a6f945c1c75af006546422e5c7d108548565ef7dacba29bdca",
+   "rule_id": "RP1",
+   "file": "skills/mcp-builder/reference/node_mcp_server_v2.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:22bd757dae4cfd89783d242fc5bab11708ae4b7898d1230001d7785c8a822765",
+   "rule_id": "RP1",
+   "file": "skills/mcp-builder/reference/node_mcp_server_v2.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2cb500ea0313da83bebb54e2b1da2dbca12689c85d09babeba12c3aba6c9b0db",
+   "rule_id": "RP1",
+   "file": "skills/mcp-builder/reference/node_mcp_server_v2.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:542d35f3a10009f99e8fc363044b180554ffb190d2bc601449e06db08f804f39",
+   "rule_id": "AS3",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:23d280253efb9da6b56f95ebf28b84ee979dbac40e05d1af42073f966dfc7916",
+   "rule_id": "AS3",
+   "file": "skills/claude-api/shared/managed-agents-onboarding-from-url.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:791d45cac7d8e327d9ec185440bcc6e0de25df6f66ad5244b6e0d241867e549c",
+   "rule_id": "AS2",
+   "file": "skills/claude-api/shared/prompt-audit.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b8d2c2f83f8edaa28ea0d12b773980dd3358d849e7fc02259a869699c31f3e20",
+   "rule_id": "AS1",
+   "file": "skills/skill-creator/scripts/run_eval.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cc51d0f8cfedf49618442dd9733c22dc03955040fb267f5323f3b98211ffa3b3",
+   "rule_id": "AR2",
+   "file": "skills/claude-api/python/claude-api/tool-use.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b4e9a444c97b9787c385f2814ca8e7d54e6d832faaacfcd2968d62eda0489267",
+   "rule_id": "AR2",
+   "file": "skills/claude-api/typescript/claude-api/tool-use.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7c376bb27fb0a144a8674decf989e39cfd2a106c970511f71be922ca5d88b683",
+   "rule_id": "AR1",
+   "file": "skills/discernment-nudge/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:10d95fddf05b1b7579602de5f52e0974b266aa51da3afd5794e168b725e5bae4",
+   "rule_id": "AR2",
+   "file": "skills/frontend-design/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0025f1fee7313177e429aa5124218ab2dba87dbebad9920e60ca273e39767c6a",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:21b5c0fd805a33ce4cf26a8702412cbe81a37ea0fb62f66dfe6998897ee22d1c",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e3024612af57c22cdafd70e6b49b3d20a93585d4e6657737c3d1acc2cb5fb0ca",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:46fc9b441d825988a35f371099a39d58eac5ee2d20c33ca635151654479c542b",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d583875e047afd844a76edce5a17b4ec713cae54cc2fc275b1703685c188f7a4",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ed96737d834616d87a24132ff9560e7cbd3203d767a7b3925abcf7f98315fc3c",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f6d3af4d5b374bd170c58e341594f038f1ba372236563cf61474098f736af932",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cc8534542ad53e80a8ef43b899cdabbeae2e535fb79ee4b05a1a879f54b1ba90",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1dbab94f38d0bdb6d60d7fe241bef1a640c37d6c142b9eebba5d21c636dcd12a",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:805ec77bdce41cccda38cdd327068dd089cef53937eb6ceb7d4873b9cdf8aa69",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/examples.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:03bb25df07325f6c17d04f5091d2d9c408905819093b3cf12985b46790a357ee",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d36a7cfd34283c714f8c37b1b2be7137c0a474076cccc45e10dbeb4c56a08f6f",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a325aeb332a7daac023a06b7b7e935d7f2129447c2a696f8fc6ee6527a5bf7c1",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5a50b2df36fba0265b185126800a90b13fda13a2aea34279dbc0e3c09ba1a8b1",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e8224eca41cb82a84cbb83ed4f163163aeb11f601c7513a250aead18270bc483",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:14baa65c5247036395fcb037ff1944b0a180ddc861ac87a9d1b6d6f22fa8a808",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:957578a373d44cd69720c20328e3cd6d8bca4eba3a9d3247d7b8681450dd9914",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:05a6bb02c813abb1d9dc55878d1e471537392360668fba2c8a899ac4fd7b493b",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f4a377f650db3e853caf12eda8344253dbaa67a9c310bc914e5e8335a8fe464f",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cb90f27aa9da31e44cf359f54dcf199e0ec0bbc4a45e6c41eb309ec03b68e950",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9492164714121fbde074fcb4cc3f8ec6602bb63038bc1e326f97c59cad33dd8f",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a0ca7c2e8ba9138a6a0aae5979f07dbbc1cfc477f43ad5554e7517ddcb90f491",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:bc550dd0a184b1ba10b309cc92a7a26f5b0c798913f3400a250a7d77761830b8",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c7045c8bf27846c03ca093841abb2c64e20f1e8c3c0960741c802977eeffa4c4",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3aa1adb1c4d4cff260fe6f369ad3dc3179226b13079049ec7d89b04df1108747",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:07340244a0c9555b753080a0f6a25c0e9437e0174398c5790dfc5c06a2e1817d",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:18244df3a318e1050aa36e2bb0073fbe293bb053ab228b4296842a9ed41d516c",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:98c638df798618e8107b5d5895a3b115db1fc73ef556c4be3af269966c0e19b7",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:eb81f46666e8bb861f653cef995504f884cccbcfe86813714cb9faa105b1d120",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f469e3a71f49ac6e80c6295a3bffc8a812ce3d3b923b4400cade0f963e18cd70",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a9ef579e0add543910fe1bf85b868cca70943102c0d54a96feec8858a81bbc57",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f06eaec34011c7ca8466cf71f0e7869f7b7041816e0d73389771258dcfb60ffb",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:092836fd64c27ca8341426fa11215a7dc2a65d528d9da9448eb6f579a17fc22a",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:880970b1e24b3ad11d12364e9c08c4e7e72c5d10e0cc9bd175f0106c85daed86",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:29ead50b5b28fae43cb844f99c244dba310d2bd57351eab01750213f790d84c7",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:22032bce28ce1feddf736985e263b7102da4ab72489e96ebd5ebbc895ff18e5b",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d3ee1ed6cf46831437b60631a510eb011b2ff998ccf7024cf960ff4320e822b4",
+   "rule_id": "E1",
+   "file": "skills/claude-api/curl/managed-agents.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:fe1b6c75d95962ef641347e7a698fab104971cef01f3ad3599ed48ea0997c177",
+   "rule_id": "E1",
+   "file": "skills/claude-api/go/managed-agents/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d6f64e983bdccd2636f478a5eac67b032064972377307b9360db130e96bc9cfb",
+   "rule_id": "E1",
+   "file": "skills/claude-api/java/managed-agents/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:5b8e822b14c7287fe9a61fa2bccf89b09a17f80c7c0bfe0a472be0419443f443",
+   "rule_id": "E1",
+   "file": "skills/claude-api/php/managed-agents/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9d973f486103b5cd428c93dc6b200bc091676abc522a06d38bb2c4c699037b8c",
+   "rule_id": "E1",
+   "file": "skills/claude-api/php/managed-agents/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:40467ceca797b805e9c26c9dc92b8156953893e400115852e655025864ef9b2d",
+   "rule_id": "E4",
+   "file": "skills/claude-api/python/claude-api/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ae56ee3ca1989ce413a906c898dfe6c74913f72f2e198f1ebcfbc1ea964931cf",
+   "rule_id": "E1",
+   "file": "skills/claude-api/ruby/managed-agents/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:906d6c042c9f27bb50bd24890a7195c635e3f1dd766b975b27c399688aaa066c",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/admin-api.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:bc63a79ddf2dc23479f2db4fa323340462e9f2e6942c2b007b2a26881fcdb617",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:21ad764d9d393f573d6c7114375efc346923ba4952d6e03884406e4cb0193e33",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:10e8ff1413063263463f3e93bff602d87e847998371b81f5369d3e8c4edb8e7e",
+   "rule_id": "E4",
+   "file": "skills/claude-api/shared/live-sources.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2b536f4e4641864952a99975c58d6161c3b75dd78d43dc3cd79144699907ebee",
+   "rule_id": "E4",
+   "file": "skills/claude-api/shared/live-sources.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c30ebb1f61b8bcd4223ea9fcb7e5e02d7d7562f8dbe3497672b9a48d45fb506b",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/managed-agents-api-reference.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8c24e24f938dc744940cfbd224d335a33a2a547232c46fdd59674df820b852fe",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/managed-agents-environments.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6daf95d681af7d52d3705e58e0a47865533ec43d0904bd31a49ff9c6eba0fe75",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/managed-agents-environments.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d88b8fd6578c2a3f05615e6332d5a2fb81f97afabc89f123e2ad5fe4ae21a6db",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/managed-agents-quickstarts/incident-commander.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a952ed0c2217bc3bf00492cdff71a80fc5e5a58995df4ba79d269320c4c18bb9",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/managed-agents-scheduled-deployments.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a411620f146de42087b70f4c72985cae5ccd527ddd018f9fe8d6c554371b58bf",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/managed-agents-scheduled-deployments.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c8ed327cd19ac58454fb290cfde39c1b74bef0390b8e17daca0ca74973c1881f",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/managed-agents-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b1513c05a6ffa8727760e8b6ec1e08d361a40251230f9fddf4f88ce1f5eab827",
+   "rule_id": "E4",
+   "file": "skills/claude-api/shared/model-migration.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ee97d9149fbe1c334fde6ddf9202f7315bb3abdc5e1b59b0bfa4658691dd7bdc",
+   "rule_id": "E1",
+   "file": "skills/claude-api/shared/models.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ef51d29c6701c603ddb224c6b67301be41e629bbfd26af0e17651b1909a21075",
+   "rule_id": "E4",
+   "file": "skills/claude-api/typescript/claude-api/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2cdb2c5977bc2238eec2e5b62e05263ad685562d6b57b588eaff340e80a29bd2",
+   "rule_id": "E2",
+   "file": "skills/docx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:594aafd9584c236a20e6d52f18fc0f9cde57f1ddec2123e45ea0bf14636ff13f",
+   "rule_id": "E1",
+   "file": "skills/mcp-builder/reference/node_mcp_server.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8abb9a8ccae2e527fa63c19494a27a5af5babb38627f3b92f422059e01c12abb",
+   "rule_id": "E1",
+   "file": "skills/mcp-builder/reference/node_mcp_server_v2.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:37e031c7624a6698ca7ab4794afba706093bbeb14b18bb2d8da95e1211727cda",
+   "rule_id": "E1",
+   "file": "skills/mcp-builder/reference/python_mcp_server.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ab4f4fc3e665901187ad2b1e36e0d043d81c1d89e59243982e5be4b5bbf9af9c",
+   "rule_id": "E2",
+   "file": "skills/pptx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2baec3317070492a2c424b4f3b05930442fdffc6029a2cd0fb5189b0e35d2d67",
+   "rule_id": "E2",
+   "file": "skills/skill-creator/scripts/improve_description.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:eba4a74333a1252ef3adb0c4738ee801e84e9c584b9828495e0485729f05fada",
+   "rule_id": "E2",
+   "file": "skills/skill-creator/scripts/run_eval.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2686c4ad25d8906d81b9eb733dffd623791c7fe6192f9fb632498824c06248bf",
+   "rule_id": "E2",
+   "file": "skills/xlsx/scripts/office/soffice.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4f4e016c9eff56d56808d8dd81b19272ae6a62c259e9e13c2561c61358f04e01",
+   "rule_id": "EA3",
+   "file": "THIRD_PARTY_NOTICES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3dc3e0b407feb6a7c24d11706d25e7280bed83aa12a399e57edf941d3893a196",
+   "rule_id": "EA3",
+   "file": "THIRD_PARTY_NOTICES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e0c9a30e5afadb44e2efa073f75c2b50ac57e2925c49ba0adf9647a2e3b96e1f",
+   "rule_id": "EA3",
+   "file": "THIRD_PARTY_NOTICES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2a7738f2c305d1b528c2f4c1078adf745df087b387e988518ef648e2ecfa109c",
+   "rule_id": "EA3",
+   "file": "THIRD_PARTY_NOTICES.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:63378764bda18ab0a8be117e694d33162a04ae3d45693712d5e3a739e0b56aae",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a1f56f6e47fb9063e7ebdc5475bab9805a391218e95febddf7344acf97b710be",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:3d5f88ba62ceb3d1dc90e153887224078f8a73c0a2552d49925118b90a87cc27",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:032cee814bb08f98da1563c13504a90542c1eadde2b03c64022c26891de6923a",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/go/claude-api/tool-use.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8b3de3bb1e94491e463e4cb72d13a45e923f94875935f6ffe14c05c2883fdafe",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/php/claude-api/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0817771e37a39600dc26b2f02697a515748db957e173fdd739482d34e1a45eca",
+   "rule_id": "EA4",
+   "file": "skills/claude-api/python/claude-api/README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:04c4a045a7b2e2c01e41063ed2813c1eca8ad62950aded6563ea0a007e533c8d",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/python/claude-api/tool-use.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:88a48ad42ee7838cd39b6a9174422d7a992e6e6ee020d9328fabb13e4b843745",
+   "rule_id": "EA5",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0d3be9ff045698d6a42967f0aabe5f0fed19ffc7386fa4f8a76253c79e7f82a2",
+   "rule_id": "EA5",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:697e6648844d18dbda6876f0a03563958245a35aa9ee1c2b43a34788c9b1d3ce",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/evals/build-eval.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2e89030d655a854ab06c4070619136cfa1024a72d88227f42416f2f184de40d0",
+   "rule_id": "EA3",
+   "file": "skills/claude-api/shared/evals/build-eval.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a79f9aa0873f8733901c4f95631a36c297b5356181cc84e6383c4e1fb9192b89",
+   "rule_id": "EA3",
+   "file": "skills/claude-api/shared/evals/eval-audit.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:417255dbec7f214b8bb76a27803d69a84a3879ea7248220117fb9ac5acdc4553",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/evals/eval-hillclimb.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7f169ceb9257691502cfdb29a447c196a6ab7cbb80e366ffa201870e92217cdb",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/managed-agents-onboarding-from-quickstart.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:96f7b41ce69f1539de2db3dd7c4c190c5c3b5f8a0da22d110419c8b4c2c068cd",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/managed-agents-onboarding-from-quickstart.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e0d32960db93029fa7aafd01e551102bc2bf706392a9c78a414fd6da629d6e9e",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/managed-agents-onboarding-from-quickstart.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:381aa727f7bceb62768e52b02e8095a8840a7ebc3926580ee972b9a529a6bd3f",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/managed-agents-outcomes.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:70834e9e25a42b96a054c50a1858cbe48057294f49d1495157c98662f76a5386",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/managed-agents-quickstarts/bug-hunter.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:caa17cf509d9595aa01560f576c55e404599e71275511549b07318f387ce87c5",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/managed-agents-quickstarts/explainer-video-maker.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:26bb4eb1df3ab5d251ddba76355a655ceb2bd00a20a101906d3754eebf1bc05b",
+   "rule_id": "EA1",
+   "file": "skills/claude-api/shared/managed-agents-quickstarts/performance-tuner.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8223447988a78673d732c769273efaee388b605e04765ec6b69a2e643069fb80",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/managed-agents-quickstarts/performance-tuner.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:eb522036ebb3e1204c500e1fcd820175e1de9afe27c6940aaeee3f4228c439ec",
+   "rule_id": "EA1",
+   "file": "skills/claude-api/shared/managed-agents-quickstarts/watchlist-scanner.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:36eeafc76a03dd0a780474d5eeface8ef168e7df8edfbb05cb8d22361455296b",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/managed-agents-quickstarts/watchlist-scanner.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:18b79a9164f23db334d0cef29225e348ef7b509e9ea9b4eb6df4b5f86800cf2f",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/model-migration.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e0ca3775568d82fe86625bcd248338e94d06c51f1f95c29777808d4fb6cecf9e",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/model-migration.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:f7c651322b88d267619a27cae3d9e401ee50f276427a24643695af3d6063487d",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/model-migration.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6b32eb3657685ed1eda1a84e29068eaa4b2fdc18096848a2648b7cb16b530795",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/model-migration.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:60a37b6375f13fac29bb2bb8263475b2b0d453214709060f0787d22f6f5763e6",
+   "rule_id": "EA1",
+   "file": "skills/claude-api/shared/model-migration.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e989a43cd1acee3548616ee7f9d5752c1d1eeb75795a24774b0a45b6349634c7",
+   "rule_id": "EA2",
+   "file": "skills/claude-api/shared/prompt-audit.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:156efbd483bfce079eb85246de3990a89fb152b10c94c0578e9fbee034807ba4",
+   "rule_id": "EA5",
+   "file": "skills/claude-api/shared/token-counting.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9a0c37e2bd549e81c242e577bbe80ae6f8b21854112c8b218493e893ed90e097",
+   "rule_id": "EA1",
+   "file": "skills/mcp-builder/reference/evaluation.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d242692461f15efaf36da2067bf1e136ca83af9205e916b02a87a779e782915b",
+   "rule_id": "EA2",
+   "file": "skills/mcp-builder/reference/node_mcp_server_v2.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:84ada146f82004821b2c8220c34e92bfcb95a3a60dbbfc61cb9e563fdae06c92",
+   "rule_id": "MP2",
+   "file": "skills/claude-api/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8f886f5d32890e43e7c5ba163565ac5d6670569edc285379f2db5583f6ef7091",
+   "rule_id": "MP2",
+   "file": "skills/claude-api/shared/agent-design.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:54f374d09d8ad3ae1b12930c6e1e362a95ce8518a7813aef11bb5663d764c768",
+   "rule_id": "MP3",
+   "file": "skills/claude-api/shared/preserved-thinking-migration/causes.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:30b1e4155bac1055b7a32fbf573257fb0b33cf93d5b12673393cb9cfb894e9fa",
+   "rule_id": "MP1",
+   "file": "skills/claude-api/shared/prompt-audit.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c38393d18681e2ba31fb04af64b3cc7c3170d07e7cb7a9627b1373dd092a6fd4",
+   "rule_id": "PE2",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a52786880a50184bd6ed53f8798458b033f0ddc21f085140b6bfb52728b4d672",
+   "rule_id": "PE3",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c3bcf8aa82e8e10c7a47bc3af9b2287ea904efc79f57be466b9c7a8b774231b7",
+   "rule_id": "PE3",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:0e6bdc27c1fac280409992b1b562674f2e430e5af07e74b9cacaefe21ae8666b",
+   "rule_id": "PE3",
+   "file": "skills/claude-api/shared/evals/report/build-report-lite.mjs",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:cad3e73d9bf6d80bcd5609b5015918b42c36f5dcf422a2ddc2b3ed77c081b9c9",
+   "rule_id": "PE3",
+   "file": "skills/claude-api/shared/evals/report/runner-scaffold.mjs",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:1644f9e56621f933f4fb600c60cc783215ce905ea314e4112074ef99f889cecc",
+   "rule_id": "PE3",
+   "file": "skills/claude-api/shared/managed-agents-environments.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:9a89ea899b309d6450dc8e9e2fd533153189a3fe75a709052827d0228dd19106",
+   "rule_id": "PE2",
+   "file": "skills/claude-api/shared/managed-agents-self-hosted-sandboxes.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:434409dfc16297cf5f67a903588a82320834a425a04c3fe03ae1e77b2fa9214c",
+   "rule_id": "PE3",
+   "file": "skills/claude-api/shared/managed-agents-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d6c99502ad102b10a9af018b5c170b7dbb8ccdc83b32e2be1951a43c36f5d19a",
+   "rule_id": "PE3",
+   "file": "skills/claude-api/shared/managed-agents-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d55dbe30f9df90ad3e3d8ad86f04dcc0c833363e43d2f1f02a6b649a89dd9483",
+   "rule_id": "PE3",
+   "file": "skills/claude-api/shared/managed-agents-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:015ebe6152f3a1cf81c70a48ede1c32133c424851b3526b4e319b99b36be92e4",
+   "rule_id": "PE2",
+   "file": "skills/claude-api/shared/model-migration.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:874eb6df6f1206146a7b27be3a80087d34f36e4e1a6c2fb9fa6e8441432ed8e4",
+   "rule_id": "PE3",
+   "file": "skills/mcp-builder/reference/mcp_best_practices.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:d29c7a27e9fd33b1ec80a3739633ddde9a935b9c3d667dd495bc1297f7641625",
+   "rule_id": "P4",
+   "file": "skills/claude-api/shared/managed-agents-quickstarts/watchlist-scanner.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:33538d2cd7336181ae2271b051af83f4609ffdc0f4055a44de7187899f1de398",
+   "rule_id": "RA2",
+   "file": "skills/skill-creator/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7bda802ef8c503fdbd035d14a97f3d54543eeb0997ec148eb14e960cabdd6473",
+   "rule_id": "SC2",
+   "file": "skills/claude-api/shared/managed-agents-onboarding-from-url.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:01c8ff40b803978fa39886608f3c3bf3a4527a96fc2ccbb4a235ae8e5d56de39",
+   "rule_id": "SC1",
+   "file": "skills/mcp-builder/scripts/requirements.txt",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:62d81e2cf5fcebb3a1c079508b1c47d0d2d37a7db7f5388340d4293595a89c61",
+   "rule_id": "SC1",
+   "file": "skills/mcp-builder/scripts/requirements.txt",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:c433e9a794d9bb4b299617ff70f700de56c97f0cb8cb1f65264324818bff0603",
+   "rule_id": "SC1",
+   "file": "skills/slack-gif-creator/requirements.txt",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:74a486c742a96091bedd1250bc0f28826e1153efc86678cb268b98eb25759b0a",
+   "rule_id": "SC1",
+   "file": "skills/slack-gif-creator/requirements.txt",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a1b14119ed733e41899f674c8fc6f7c0b40d72ea8b4cea50ea261d1f67882956",
+   "rule_id": "SC1",
+   "file": "skills/slack-gif-creator/requirements.txt",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:78b1c894b27390dcb744eebea1a3adbc259d6728cd1736cfc9617bfcbfdea3f8",
+   "rule_id": "SC1",
+   "file": "skills/slack-gif-creator/requirements.txt",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b24802f8e141be8be66da2862a8ba45fbc7a8c6e00efcb94bdbaf476d5d1cfc2",
+   "rule_id": "SC4",
+   "file": "skills/mcp-builder/scripts/requirements.txt",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4372916016181da705eec60c7c4b676fde2794e7707d1ed46bb1f810d19d1c17",
+   "rule_id": "TM2",
+   "file": "skills/claude-api/shared/anthropic-cli.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:8389608d43e2f3f728a006c55731426d805458fadd21898b7fdc287a42c4e943",
+   "rule_id": "TM2",
+   "file": "skills/claude-api/shared/managed-agents-self-hosted-sandboxes.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:22daf8e7101be7cf341c43c912e56b88a57e4fb93c287a7cf15ca0d4bafd2553",
+   "rule_id": "TM1",
+   "file": "skills/claude-api/shared/managed-agents-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:543ba256470cc5d102708c756e1dc59fc6081f1fe8de4368656ef41c40d088d5",
+   "rule_id": "TM1",
+   "file": "skills/claude-api/shared/managed-agents-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4ab6074a081e5eb43f302134c38aeca77f314263bb6c2fc9137dcc53e7eb19e0",
+   "rule_id": "TM1",
+   "file": "skills/claude-api/shared/managed-agents-tools.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7a7f00603d78900a155089078fd01e6ce443ff2b4ab2a5a3ccc854ef966c6e06",
+   "rule_id": "TM1",
+   "file": "skills/docx/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:4f8ecfd021746dcc661601e176702dd5aa43ff777786c4e23ffd39b010e566b6",
+   "rule_id": "TM2",
+   "file": "skills/docx/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:a70343e8e79652e75d07ad4e6719d81dc8db84c3edabeab2bb33f8544e701f9f",
+   "rule_id": "TM1",
+   "file": "skills/pptx/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:2bfe106bbc606b8cb8d224ffc16b2a486cce155a796a86fcaddf348999e05dbb",
+   "rule_id": "TM2",
+   "file": "skills/pptx/SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:b4faffc48cccbfa3d85acc6d950132df947c8f4608a9afebf609d5249c053442",
+   "rule_id": "TM1",
+   "file": "skills/webapp-testing/scripts/with_server.py",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7040403f9d68fb6cdb253a5f6f32fb71102b26a92c28da68994e22478270553e",
+   "rule_id": "YR4",
+   "file": "skills/claude-api/shared/model-migration.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

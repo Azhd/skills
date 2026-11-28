@@ -1,0 +1,31 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:7f9546dc896447f50a5b2890229fd3c2a6a488b8d34c035521f244f5d126344d",
+   "rule_id": "AR2",
+   "file": "README.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:6da342583163548c19738f75758b14ea0645b38ee36ff5273c6b4f82947bc576",
+   "rule_id": "AR3",
+   "file": "references/fail-open-security.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:7190ffc09693520f66377058af53ee4b74cc50e87fed4cd95ffcd099b865d500",
+   "rule_id": "TM3",
+   "file": "references/permissive-access.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:ebe484a10c52a3da84ff7931bd88ef70aad017c8128bfe7f9066d5f868226ead",
+   "rule_id": "TM3",
+   "file": "references/permissive-access.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

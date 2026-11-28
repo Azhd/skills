@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:ec9e8108925daae03f997dd28a4d90e1b703db9f98dab9e37fb81ab2a27a100f",
+   "rule_id": "RP1",
+   "file": "AGENTS.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:700d98d97459108e8efa79f240672641da969d02ff0de73ac88068a0838d45c7",
+   "rule_id": "RP1",
+   "file": "rules/rendering-svg-precision.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:137bf64fbd4b9bba3ac1ade735f289b34822486fa557395d95e7c9ba242d5888",
+   "rule_id": "OH1",
+   "file": "AGENTS.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:380d243bc4ff00f21cd6c3c1abdb7e9ed618a9ebbb2b25565c00d6c2dc5e632f",
+   "rule_id": "OH1",
+   "file": "rules/rendering-hydration-no-flicker.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  },
+  {
+   "hash": "sha256:e79a82e04db20e1692350b00bdc4be00f87533534bda1955a605359e667f2c9e",
+   "rule_id": "AE1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}

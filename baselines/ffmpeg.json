@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "scanner_version": "2.12.0",
+ "rules": [],
+ "fingerprints": [
+  {
+   "hash": "sha256:19d725e280e2b6d833809f1541a2723c597ba314fa04ffdcae8fa5f01355ec43",
+   "rule_id": "RA1",
+   "file": "SKILL.md",
+   "reason": "Revisado à mão em 2026-11-28 (ver SEGURANCA.md)"
+  }
+ ]
+}
